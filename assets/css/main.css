@@ -1644,15 +1644,10 @@ html[data-tv-mode="on"] .player__head { gap: 16px; padding: 18px 22px 44px; }
 .player__video-wrap:-webkit-full-screen .player__head { padding: 18px 24px 52px; }
 .player__video-wrap.is-controls-hidden .player__head { opacity: 0; pointer-events: none; }
 .player__video-wrap.is-controls-hidden .player__head > * { pointer-events: none; }
-/* На сенсорных экранах верхний ряд не должен исчезать: иначе кнопка
-   выезжающей панели каналов становится недосягаемой для касания. */
-@media (hover: none), (max-width: 720px) {
-  .player__video-wrap.is-controls-hidden .player__head,
-  .player__video-wrap.is-controls-hidden .player__head > * {
-    opacity: 1;
-    pointer-events: auto;
-  }
-}
+/* Шапка скрывается вместе с остальными контролами и на сенсорных
+   экранах: касание видео/плеера снова показывает её (showControls).
+   Раньше верхний ряд оставался видимым, из-за чего на мобильных
+   «шапка» висела поверх видео после автоскрытия контролов. */
 .player__head-group {
   display: inline-flex;
   align-items: center;
