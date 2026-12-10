@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Спорт">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2=".3" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".42"/>
+    <stop offset="45%" stop-color="#171720"/>
+    <stop offset="100%" stop-color="#09090d"/>
+  </linearGradient>
+  <radialGradient id="g1" cx="36%" cy="23%" r="58%">
+    <stop offset="0%" stop-color="#facc15" stop-opacity=".82"/>
+    <stop offset="100%" stop-color="#facc15" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="67%" cy="72%" r="55%">
+    <stop offset="0%" stop-color="#34d399" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch" result="n"/><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .055 0" result="a"/><feBlend in="SourceGraphic" in2="a" mode="soft-light"/></filter>
+  <linearGradient id="v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#000" stop-opacity=".05"/>
+    <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000" stop-opacity=".62"/>
+  </linearGradient>
+</defs>
+<rect width="400" height="600" fill="#0c0c11"/>
+<rect width="400" height="600" fill="url(#bg)"/>
+<rect width="400" height="600" fill="url(#g1)"/>
+<rect width="400" height="600" fill="url(#g2)"/>
+<ellipse cx="177" cy="193" rx="170" ry="120" fill="#fff" fill-opacity=".025"/>
+<g filter="url(#n)"><g transform="translate(200 295)" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-62-98h124v62c0 48-27 86-62 104-35-18-62-56-62-104z" fill="#34d399" fill-opacity=".10"/>
+  <path d="M-62-58h-40v28c0 32 20 52 48 60M62-58h40v28c0 32-20 52-48 60" opacity=".75"/>
+  <path d="M0 68v52M-48 130h96" />
+  <path d="m0-42 18 36 40 6-29 28 7 40-36-19-36 19 7-40-29-28 40-6z" fill="#fff" fill-opacity=".18"/>
+</g></g>
+<rect width="400" height="600" fill="url(#v)"/>
+</svg>

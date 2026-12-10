@@ -19,7 +19,7 @@
           group: (groupMatch && groupMatch[1]) ? groupMatch[1] : 'Без группы'
         };
       } else if (t.charAt(0) !== '#' && current) {
-        current.url = t;
+        current.url = normalizeUrl(t);
         channels.push(current);
         current = null;
       }
@@ -28,7 +28,24 @@
   }
 
   function normalizeUrl(url) {
-    return url.replace(/^["']|["']$/g, '').trim();
+    return String(url || '').replace(/^["']|["']$/g, '').trim();
+  }
+
+  function parsePlaylistJson(text) {
+    var data = JSON.parse(text);
+    var items = Array.isArray(data) ? data : (data && Array.isArray(data.items) ? data.items : null);
+    if (!items) throw new Error('bad-json-playlist');
+    return items.map(function (item) {
+      if (!item) return null;
+      var url = normalizeUrl(item.url || item.stream || item.src || '');
+      if (!/^https?:\/\//i.test(url)) return null;
+      return {
+        name: String(item.name || item.title || 'Без названия').trim() || 'Без названия',
+        logo: String(item.logo || item.image || item.thumb || '').trim(),
+        group: String(item.group || item.category || (data && data.title) || 'Без группы').trim() || 'Без группы',
+        url: url
+      };
+    }).filter(Boolean);
   }
 
   function loadPlaylist(url) {
@@ -53,7 +70,15 @@
         return r.text();
       })
       .then(function (text) {
-        if (!text || text.length < 10) throw new Error('empty');
+        if (!text || text.length < 2) throw new Error('empty');
+        var trimmed = text.trim();
+        // JSON-плейлист (локальный каталог/манифест) — удобно для модерации.
+        if (trimmed.charAt(0) === '{' || trimmed.charAt(0) === '[' || /\.json(\?|#|$)/i.test(String(url || ''))) {
+          try { return parsePlaylistJson(trimmed); } catch (e) {
+            // если это был .json, пробрасываем ошибку; иначе пробуем как M3U
+            if (/\.json(\?|#|$)/i.test(String(url || ''))) throw e;
+          }
+        }
         return parseM3U(text);
       })
       .catch(function (e) {
@@ -64,6 +89,7 @@
   }
 
   window.dev4revParseM3U = parseM3U;
+  window.dev4revParsePlaylistJson = parsePlaylistJson;
   window.dev4revLoadPlaylist = loadPlaylist;
   window.dev4revNormalizeUrl = normalizeUrl;
 })();

@@ -1,0 +1,157 @@
+﻿<!doctype html>
+<html lang="ru" data-tv-mode="auto">
+<head>
+  <meta charset="utf-8">
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0a0a">
+  <script src="./assets/js/theme-init.js"></script>
+  <title>Попади в телевизор — dev4rev TV</title>
+  <meta name="description" content="Оставьте заявку, чтобы попасть в раздел «Я в телевизоре» на dev4rev TV. Модерация ручная, ссылки только прямые и без сокращений.">
+  <link rel="canonical" href="https://tv.dev4rev.ru/in">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="dev4rev TV">
+  <meta property="og:title" content="Попади в телевизор — dev4rev TV">
+  <meta property="og:description" content="Отправьте заявку, и ваш материал может попасть в эфир dev4rev TV после модерации.">
+  <meta property="og:url" content="https://tv.dev4rev.ru/in">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/main.css">
+  <link rel="stylesheet" href="./assets/css/pages.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <div class="page-header__inner">
+        <a class="page-brand" href="./">dev4rev<span class="dot">.</span>tv</a>
+        <a class="page-back" href="./">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          На главную
+        </a>
+      </div>
+    </header>
+
+    <main class="doc-page join-page">
+      <p class="doc-eyebrow">Эфир · заявка</p>
+      <h1>Попади в телевизор</h1>
+      <p class="doc-lead">
+        Хотите попасть в раздел <strong>«Я в телевизоре»</strong>? Заполните заявку.
+        Мы проверяем материалы вручную и публикуем только то, что подходит по правилам.
+      </p>
+      <div class="doc-meta">
+        <span class="doc-chip doc-chip--accent">Ручная модерация</span>
+        <span class="doc-chip">Только прямые ссылки</span>
+        <span class="doc-chip">Без сокращателей</span>
+      </div>
+
+      <section class="doc-section join-form-wrap">
+        <h2>Заявка</h2>
+        <form class="join-form" id="tvJoinForm" data-endpoint="https://formsubmit.co/ajax/hello@dev4rev.ru" novalidate>
+          <input type="text" name="_honey" class="join-form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <label class="join-form__field">
+            <span class="join-form__label">Откуда вы о нас узнали? <span class="join-form__req">*</span></span>
+            <select class="join-form__input join-form__select" name="source" id="sourceSelect" required>
+              <option value="" selected disabled>Выберите вариант</option>
+              <option value="Поисковик">Поисковик</option>
+              <option value="Threads">Threads</option>
+              <option value="Пикабу">Пикабу</option>
+              <option value="ВК">ВК</option>
+              <option value="Другое">Другое</option>
+            </select>
+          </label>
+
+          <label class="join-form__field" id="sourceOtherWrap" hidden>
+            <span class="join-form__label">Уточните, откуда <span class="join-form__req">*</span></span>
+            <input class="join-form__input" type="text" name="source_other" id="sourceOther" maxlength="120" placeholder="Например: Telegram, друг, YouTube">
+          </label>
+
+          <label class="join-form__field">
+            <span class="join-form__label">Никнейм (с указанием платформы) или почта <span class="join-form__req">*</span></span>
+            <input class="join-form__input" type="text" name="contact" required maxlength="120" autocomplete="email" placeholder="@nickname (Telegram) или name@example.com">
+            <span class="join-form__hint">Нужен для связи по заявке. Публично мы ничего не публикуем без вашего согласия.</span>
+          </label>
+
+          <label class="join-form__field">
+            <span class="join-form__label">Ссылка на плейлист, который хотите добавить <span class="join-form__opt">(опционально)</span></span>
+            <input class="join-form__input" type="url" name="playlist_url" maxlength="500" inputmode="url" placeholder="https://...">
+            <span class="join-form__hint">Прямая ссылка на M3U/M3U8/XML-плейлист.</span>
+          </label>
+
+          <label class="join-form__field">
+            <span class="join-form__label join-form__label-row">
+              <span>Ссылка на фото/видео с вашим участием для вставки в стрим <span class="join-form__req">*</span></span>
+              <button type="button" class="join-form__help" id="mediaHelpBtn" aria-expanded="false" aria-controls="mediaHelp" aria-label="Поддерживаемые форматы ссылок">?</button>
+            </span>
+            <input class="join-form__input" type="url" name="media_url" required maxlength="500" inputmode="url" placeholder="https://...">
+            <div class="join-form__help-box" id="mediaHelp" hidden>
+              <strong>Поддерживаемые форматы ссылок</strong>
+              <ul>
+                <li>Прямые HTTPS-ссылки на файл: <code>.mp4</code>, <code>.webm</code>, <code>.m3u8</code>, <code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.webp</code>.</li>
+                <li>Публичные ссылки на страницы/посты с материалом: YouTube, VK Video, Telegram (публичный пост/канал), Rutube.</li>
+                <li>Ссылка должна открываться без входа в аккаунт и без платной подписки.</li>
+                <li>Сокращённые ссылки не принимаются: <code>bit.ly</code>, <code>t.me/+...</code> инвайты, <code>clck.ru</code>, <code>goo.gl</code>, <code>tinyurl.com</code> и похожие.</li>
+              </ul>
+            </div>
+          </label>
+
+          <label class="join-form__check">
+            <input type="checkbox" name="rights_confirmed" required>
+            <span>Я подтверждаю, что имею права на этот материал/ссылку и согласен(на) на обработку данных заявки для модерации и обратной связи.</span>
+          </label>
+
+          <div class="join-form__actions">
+            <button type="submit" class="join-form__submit" id="tvJoinSubmit">
+              <span>Отправить заявку</span>
+            </button>
+            <p class="join-form__note">Заявка отправится на <a href="mailto:hello@dev4rev.ru">hello@dev4rev.ru</a>.</p>
+          </div>
+
+          <p class="join-form__status" id="tvJoinStatus" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="doc-section">
+        <h2>Правила модерации и публикации</h2>
+        <ul>
+          <li>Заявки проверяются вручную. Срок проверки зависит от очереди и качества материала.</li>
+          <li>Публикуются только материалы, которые можно легально показывать и которые открываются по рабочей ссылке.</li>
+          <li>Не принимаются: пиратский контент, спам, реклама сомнительных сервисов, оскорбительный/опасный материал, фейки, приватные или платные ссылки.</li>
+          <li>Ссылка на плейлист должна вести на реальный плейлист (M3U/M3U8/XML) и быть доступной по HTTPS.</li>
+          <li>Ссылка на фото/видео должна вести на ваш материал или материал, который вы имеете право предоставить для показа.</li>
+          <li>Мы можем отказать в публикации без объяснения причин или запросить уточнение по контакту.</li>
+          <li>После одобрения материал может быть добавлен в раздел «Я в телевизоре» и/или в плейлист проекта.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section">
+        <h2>Форматы и требования к ссылкам</h2>
+        <ul>
+          <li><strong>Плейлисты:</strong> прямые HTTPS-ссылки на <code>.m3u</code>, <code>.m3u8</code>, <code>.xml</code>.</li>
+          <li><strong>Видео/фото:</strong> прямые HTTPS-ссылки на <code>.mp4</code>, <code>.webm</code>, <code>.m3u8</code>, <code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.webp</code>.</li>
+          <li><strong>Допустимые публичные страницы:</strong> YouTube, VK Video, Rutube, Telegram (публичный пост/канал).</li>
+          <li><strong>Не принимаются сокращённые ссылки:</strong> bit.ly, tinyurl.com, clck.ru, goo.gl, t.co, shorturl и любые другие редиректы/сокращатели.</li>
+          <li>Ссылка должна быть полной, прямой и открываться без авторизации.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <div class="page-footer__inner">
+        <span>© <span id="since">2023</span>–<span id="y"></span> dev4rev</span>
+        <a href="./privacy">Политика конфиденциальности</a>
+        <a href="https://dev4rev.ru/">dev4rev.ru</a>
+      </div>
+    </footer>
+  </div>
+  <script src="./assets/js/theme.js" defer></script>
+  <script src="./assets/js/consent.js" defer></script>
+  <script src="./assets/js/tv-join.js" defer></script>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

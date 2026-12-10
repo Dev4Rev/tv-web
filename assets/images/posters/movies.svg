@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Фильмы">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2=".3" y2="1">
+    <stop offset="0%" stop-color="#f87171" stop-opacity=".42"/>
+    <stop offset="45%" stop-color="#171720"/>
+    <stop offset="100%" stop-color="#09090d"/>
+  </linearGradient>
+  <radialGradient id="g1" cx="47%" cy="24%" r="58%">
+    <stop offset="0%" stop-color="#fbbf24" stop-opacity=".82"/>
+    <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="51%" cy="66%" r="55%">
+    <stop offset="0%" stop-color="#f87171" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#f87171" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch" result="n"/><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .055 0" result="a"/><feBlend in="SourceGraphic" in2="a" mode="soft-light"/></filter>
+  <linearGradient id="v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#000" stop-opacity=".05"/>
+    <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000" stop-opacity=".62"/>
+  </linearGradient>
+</defs>
+<rect width="400" height="600" fill="#0c0c11"/>
+<rect width="400" height="600" fill="url(#bg)"/>
+<rect width="400" height="600" fill="url(#g1)"/>
+<rect width="400" height="600" fill="url(#g2)"/>
+<ellipse cx="201" cy="169" rx="170" ry="120" fill="#fff" fill-opacity=".025"/>
+<g filter="url(#n)"><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(205 315)">
+    <rect x="-132" y="-62" width="264" height="160" rx="14" fill="#f87171" fill-opacity=".10"/>
+    <rect x="-132" y="-62" width="264" height="160" rx="14"/>
+    <path d="M-132 -18h264" opacity=".35"/>
+    <path d="M-90 -62v44M-45 -62v44M0 -62v44M45 -62v44M90 -62v44" opacity=".45"/>
+    <path d="M-24 10 36 44 -24 78z" fill="#fff" stroke="none" opacity=".92"/>
+  </g>
+  <g transform="translate(205 175) rotate(-8)">
+    <rect x="-132" y="-30" width="264" height="60" rx="8" fill="#fbbf24" fill-opacity=".10"/>
+    <rect x="-132" y="-30" width="264" height="60" rx="8"/>
+    <path d="M-90 -30v60M-45 -30v60M0 -30v60M45 -30v60M90 -30v60" opacity=".45"/>
+  </g>
+</g></g>
+<rect width="400" height="600" fill="url(#v)"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Документальные">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2=".3" y2="1">
+    <stop offset="0%" stop-color="#94a3b8" stop-opacity=".42"/>
+    <stop offset="45%" stop-color="#171720"/>
+    <stop offset="100%" stop-color="#09090d"/>
+  </linearGradient>
+  <radialGradient id="g1" cx="23%" cy="35%" r="58%">
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity=".82"/>
+    <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="55%" cy="70%" r="55%">
+    <stop offset="0%" stop-color="#94a3b8" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#94a3b8" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch" result="n"/><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .055 0" result="a"/><feBlend in="SourceGraphic" in2="a" mode="soft-light"/></filter>
+  <linearGradient id="v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#000" stop-opacity=".05"/>
+    <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000" stop-opacity=".62"/>
+  </linearGradient>
+</defs>
+<rect width="400" height="600" fill="#0c0c11"/>
+<rect width="400" height="600" fill="url(#bg)"/>
+<rect width="400" height="600" fill="url(#g1)"/>
+<rect width="400" height="600" fill="url(#g2)"/>
+<ellipse cx="145" cy="225" rx="170" ry="120" fill="#fff" fill-opacity=".025"/>
+<g filter="url(#n)"><g transform="translate(200 300)" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-125" y="-78" width="185" height="132" rx="16" fill="#94a3b8" fill-opacity=".08"/>
+  <path d="M60-35 140-80v132L60 15z" fill="#22d3ee" fill-opacity=".10"/>
+  <circle cx="-34" cy="-12" r="42" />
+  <circle cx="-34" cy="-12" r="14" fill="#fff" fill-opacity=".18"/>
+</g></g>
+<rect width="400" height="600" fill="url(#v)"/>
+</svg>

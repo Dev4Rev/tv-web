@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Семейное кино">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2=".3" y2="1">
+    <stop offset="0%" stop-color="#fbbf24" stop-opacity=".42"/>
+    <stop offset="45%" stop-color="#171720"/>
+    <stop offset="100%" stop-color="#09090d"/>
+  </linearGradient>
+  <radialGradient id="g1" cx="30%" cy="32%" r="58%">
+    <stop offset="0%" stop-color="#f472b6" stop-opacity=".82"/>
+    <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="68%" cy="68%" r="55%">
+    <stop offset="0%" stop-color="#fbbf24" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch" result="n"/><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .055 0" result="a"/><feBlend in="SourceGraphic" in2="a" mode="soft-light"/></filter>
+  <linearGradient id="v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#000" stop-opacity=".05"/>
+    <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000" stop-opacity=".62"/>
+  </linearGradient>
+</defs>
+<rect width="400" height="600" fill="#0c0c11"/>
+<rect width="400" height="600" fill="url(#bg)"/>
+<rect width="400" height="600" fill="url(#g1)"/>
+<rect width="400" height="600" fill="url(#g2)"/>
+<ellipse cx="218" cy="152" rx="170" ry="120" fill="#fff" fill-opacity=".025"/>
+<g filter="url(#n)"><g transform="translate(200 308)" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="-58" cy="-35" r="34" fill="#fbbf24" fill-opacity=".12"/>
+  <path d="M-108 100c0-36 22-60 50-60s50 24 50 60" fill="#fbbf24" fill-opacity=".08"/>
+  <circle cx="58" cy="-20" r="28" fill="#f472b6" fill-opacity=".12"/>
+  <path d="M20 100c0-30 17-48 38-48s38 18 38 48" fill="#f472b6" fill-opacity=".08"/>
+  <path d="M118-95c24 0 36 14 36 34 0 30-36 56-36 56s-36-26-36-56c0-20 12-34 36-34z" fill="#fff" fill-opacity=".16" stroke="none"/>
+</g></g>
+<rect width="400" height="600" fill="url(#v)"/>
+</svg>

@@ -445,3 +445,143 @@
   .nf-actions { margin-top: 20px; }
   .nf-hint { margin-top: 14px; }
 }
+
+/* ─── Попади в телевизор (/in) ───────────────────────────────────────── */
+.join-page .doc-lead strong { color: var(--ink); }
+.join-form-wrap { margin-top: 34px; }
+.join-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 22px;
+  background: linear-gradient(160deg, rgba(255,255,255,.035), rgba(255,255,255,.015));
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(0,0,0,.22);
+}
+.join-form__hp {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px; height: 1px;
+  opacity: 0; pointer-events: none;
+}
+.join-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.join-form__field { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.join-form__label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.join-form__req { color: #ff6b88; }
+.join-form__input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  background: rgba(0,0,0,.22);
+  border: 1px solid var(--line-h);
+  border-radius: 12px;
+  outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.join-form__input::placeholder { color: #7f7f86; }
+.join-form__input:hover { border-color: #5a5a62; }
+.join-form__input:focus {
+  border-color: rgba(255,77,109,.7);
+  box-shadow: 0 0 0 3px rgba(255,77,109,.14);
+}
+.join-form__textarea { min-height: 120px; resize: vertical; line-height: 1.55; }
+.join-form__hint {
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.join-form__check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.join-form__check input {
+  width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0;
+  accent-color: #ff4d6d;
+}
+.join-form__check a { color: var(--accent); }
+.join-form__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+}
+.join-form__submit {
+  min-height: 48px;
+  padding: 0 22px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #ff4d6d, #e83f76);
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(255,77,109,.24);
+  transition: transform .15s ease, filter .15s ease, box-shadow .15s ease;
+}
+.join-form__submit:hover { transform: translateY(-1px); filter: brightness(1.04); }
+.join-form__submit:disabled { opacity: .65; cursor: wait; transform: none; }
+.join-form__note { margin: 0; font-size: 12px; color: var(--muted); }
+.join-form__note a { color: var(--accent); }
+.join-form__status {
+  min-height: 1.2em;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.join-form__status.is-ok { color: #7ee2a0; }
+.join-form__status.is-err { color: #ff9a9a; }
+.join-form__status.is-warn { color: #ffd27a; }
+@media (max-width: 720px) {
+  .join-form { padding: 16px; }
+  .join-form__grid { grid-template-columns: 1fr; }
+}
+
+.join-form__opt { color: var(--muted); font-weight: 400; }
+.join-form__select { appearance: none; cursor: pointer; }
+.join-form__label-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.join-form__help {
+  flex: 0 0 24px;
+  width: 24px; height: 24px;
+  display: inline-flex; align-items: center; justify-content: center;
+  margin-top: -2px;
+  font: inherit; font-size: 12px; font-weight: 700;
+  color: var(--muted);
+  background: rgba(255,255,255,.04);
+  border: 1px solid var(--line-h);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.join-form__help:hover,
+.join-form__help[aria-expanded="true"] { color: var(--ink); border-color: rgba(255,77,109,.45); }
+.join-form__help-box {
+  padding: 14px 16px;
+  background: rgba(255,255,255,.03);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.join-form__help-box[hidden] { display: none !important; }
+.join-form__help-box strong { display: block; margin-bottom: 8px; font-size: 13px; color: var(--ink); }
+.join-form__help-box ul { margin: 0; padding-left: 18px; }
+.join-form__help-box li { margin: 0 0 8px; font-size: 12px; line-height: 1.6; color: var(--muted); }
+.join-form__help-box li:last-child { margin-bottom: 0; }
+.join-form__help-box code { font-size: 11px; }
+.join-form__status a { color: var(--accent); }

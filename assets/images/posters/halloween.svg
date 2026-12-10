@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Хэллоуин · ужасы">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2=".3" y2="1">
+    <stop offset="0%" stop-color="#f97316" stop-opacity=".42"/>
+    <stop offset="45%" stop-color="#171720"/>
+    <stop offset="100%" stop-color="#09090d"/>
+  </linearGradient>
+  <radialGradient id="g1" cx="32%" cy="24%" r="58%">
+    <stop offset="0%" stop-color="#7c3aed" stop-opacity=".82"/>
+    <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="g2" cx="51%" cy="66%" r="55%">
+    <stop offset="0%" stop-color="#f97316" stop-opacity=".72"/>
+    <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch" result="n"/><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .055 0" result="a"/><feBlend in="SourceGraphic" in2="a" mode="soft-light"/></filter>
+  <linearGradient id="v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#000" stop-opacity=".05"/>
+    <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000" stop-opacity=".62"/>
+  </linearGradient>
+</defs>
+<rect width="400" height="600" fill="#0c0c11"/>
+<rect width="400" height="600" fill="url(#bg)"/>
+<rect width="400" height="600" fill="url(#g1)"/>
+<rect width="400" height="600" fill="url(#g2)"/>
+<ellipse cx="141" cy="229" rx="170" ry="120" fill="#fff" fill-opacity=".025"/>
+<g filter="url(#n)"><g transform="translate(200 300)" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-100 100V-22c0-68 44-112 100-112s100 44 100 112V100l-34-26-33 26-33-26-33 26-34-26z" fill="#f97316" fill-opacity=".08"/>
+  <path d="M-58-10c12-20 34-20 46 0-12 20-34 20-46 0z" fill="#fff" fill-opacity=".88" stroke="none"/>
+  <path d="M12-10c12-20 34-20 46 0-12 20-34 20-46 0z" fill="#fff" fill-opacity=".88" stroke="none"/>
+</g></g>
+<rect width="400" height="600" fill="url(#v)"/>
+</svg>

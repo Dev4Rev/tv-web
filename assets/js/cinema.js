@@ -312,10 +312,20 @@
     'bookmark': 'bookmark'
   };
 
+  function collectionPosterSrc(c) {
+    if (c && c.image) return c.image;
+    if (c && c.id) return './assets/images/posters/' + encodeURIComponent(c.id) + '.svg';
+    return '';
+  }
+
   function collectionArt(c) {
+    var src = collectionPosterSrc(c);
+    if (src) {
+      return '<img class="poster__img" alt="" loading="lazy" decoding="async" src="' + escapeAttr(src) + '"' +
+        ' onerror="this.style.display=\'none\';var f=this.nextElementSibling;if(f)f.hidden=false">' +
+        '<span class="poster__icon poster__icon--scene poster__icon-fallback" hidden>' + collectionArtFallback(c) + '</span>';
+    }
     var name = CDN_ICONS[c.id] || CDN_ICONS[c.icon] || 'tv';
-    // Без loading="lazy": иконки небольшие, а отложенная загрузка в
-    // горизонтальной полке оставляет карточки пустыми до прокрутки.
     return '<img class="poster__icon-img" alt="" ' +
       'src="https://api.iconify.design/lucide/' + name +
       '.svg?color=%23ffffff&width=96&height=96">';
@@ -1143,7 +1153,7 @@
           '<span class="poster__glow"></span>' +
           (badge ? '<span class="poster__badge">' + badge + '</span>' : '') +
           remove +
-          '<span class="poster__icon poster__icon--scene">' + collectionArt(c) + '</span>' +
+          collectionArt(c) +
         '</span>' +
         '<span class="poster__meta">' +
           '<span class="poster__title">' + escapeHtml(c.title) + '</span>' +

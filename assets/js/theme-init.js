@@ -3,7 +3,7 @@
 (function () {
   try {
     var path = window.location.pathname.replace(/\/+$/, '') || '/';
-    var known = ['/', '/index', '/index.html', '/privacy', '/privacy.html', '/404', '/404.html'];
+    var known = ['/', '/index', '/index.html', '/privacy', '/privacy.html', '/404', '/404.html', '/in', '/in.html'];
     if (known.indexOf(path) !== -1) return;
     var from = window.location.pathname + window.location.search;
     var query = from && from !== '/' ? '?from=' + encodeURIComponent(from.slice(0, 300)) : '';

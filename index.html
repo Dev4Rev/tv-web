@@ -11,7 +11,7 @@
     (function () {
       try {
         var p = location.pathname.replace(/\/+$/, '') || '/';
-        var known = ['/', '/index', '/index.html', '/privacy', '/privacy.html', '/404', '/404.html'];
+        var known = ['/', '/index', '/index.html', '/privacy', '/privacy.html', '/404', '/404.html', '/in', '/in.html'];
         if (known.indexOf(p) !== -1) return;
         var from = location.pathname + location.search;
         location.replace('/404?from=' + encodeURIComponent(from.slice(0, 300)));
@@ -550,6 +550,29 @@
   <script src="./assets/js/share.js" defer></script>
   <script src="./assets/js/mini-player.js" defer></script>
   <script src="./assets/js/consent.js" defer></script>
+
+  <a class="tv-invite" id="tvInvite" href="./in" aria-label="Попади в телевизор — оставить заявку">
+    <span class="tv-invite__glow" aria-hidden="true"></span>
+    <span class="tv-invite__icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="13" rx="2"/>
+        <path d="M8 21h8M12 17v4"/>
+        <path d="m9 9 2 2 4-4"/>
+      </svg>
+    </span>
+    <span class="tv-invite__copy">
+      <span class="tv-invite__title">Попади в телевизор</span>
+      <span class="tv-invite__desc">Отправь своё видео — покажем в эфире после модерации</span>
+    </span>
+    <span class="tv-invite__cta" aria-hidden="true">
+      <span>Заявка</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </span>
+    <span class="tv-invite__tab" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m9 9 2 2 4-4"/></svg>
+      <span>Попади в телевизор!</span>
+    </span>
+  </a>
 
   <button type="button" class="to-player" id="toPlayerBtn" aria-label="К плееру" title="К плееру">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
