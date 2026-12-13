@@ -312,23 +312,46 @@
     'bookmark': 'bookmark'
   };
 
-  function collectionPosterSrc(c) {
-    if (c && c.image) return c.image;
-    if (c && c.id) return './assets/images/posters/' + encodeURIComponent(c.id) + '.svg';
-    return '';
-  }
+  // Локальные иконки (Lucide, SVG) — хранятся в проекте.
+  var LUCIDE = {
+    'ru-audience': 'tv',
+    'ya-v-tv': 'radio',
+    'franchise-films': 'clapperboard',
+    'tv': 'tv',
+    'russian': 'flag',
+    'world': 'globe',
+    'cartoons': 'cat',
+    'kids': 'baby',
+    'family': 'users',
+    'movies': 'film',
+    'series': 'monitor-play',
+    'anime': 'sparkles',
+    'sports': 'trophy',
+    'news': 'newspaper',
+    'music': 'music-4',
+    'documentary': 'camera',
+    'entertainment': 'party-popper',
+    'classic': 'clapperboard',
+    'comedy': 'laugh',
+    'new-year': 'tree-pine',
+    'valentine': 'heart',
+    'defender': 'shield',
+    'women': 'flower-2',
+    'victory': 'medal',
+    'halloween': 'ghost',
+    'open-cinema': 'popcorn',
+    'open-torrents': 'download',
+    'favorites': 'star'
+  };
 
   function collectionArt(c) {
-    var src = collectionPosterSrc(c);
-    if (src) {
-      return '<img class="poster__img" alt="" loading="lazy" decoding="async" src="' + escapeAttr(src) + '"' +
-        ' onerror="this.style.display=\'none\';var f=this.nextElementSibling;if(f)f.hidden=false">' +
-        '<span class="poster__icon poster__icon--scene poster__icon-fallback" hidden>' + collectionArtFallback(c) + '</span>';
-    }
-    var name = CDN_ICONS[c.id] || CDN_ICONS[c.icon] || 'tv';
-    return '<img class="poster__icon-img" alt="" ' +
-      'src="https://api.iconify.design/lucide/' + name +
-      '.svg?color=%23ffffff&width=96&height=96">';
+    var icon = LUCIDE[c && c.id] || LUCIDE[c && c.icon] || 'tv';
+    var src = './assets/icons/lucide/' + encodeURIComponent(icon) + '.svg';
+    return '<span class="poster__icon poster__icon--scene">' +
+      '<img class="poster__icon-img" alt="" loading="lazy" decoding="async" src="' + escapeAttr(src) + '"' +
+      ' onerror="this.style.display=\'none\';var f=this.nextElementSibling;if(f)f.hidden=false">' +
+      '<span class="poster__icon-fallback" hidden>' + collectionArtFallback(c) + '</span>' +
+      '</span>';
   }
 
   // Если CDN недоступен, карточка остаётся с локальной SVG-иконкой.

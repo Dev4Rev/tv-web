@@ -27,8 +27,8 @@ assets/css/main.css              Стили, адаптация, cinema-режи
 assets/js/                       Логика плеера, плейлистов и подборок
 assets/data/collections.json     Описание подборок и плейлистов
 assets/data/search-index.json    Индекс для поиска
-assets/data/collections/*.m3u    Встроенные плейлисты
-assets/data/torrents/*.torrent   Файлы метаданных раздач
+play/*.m3u    Встроенные плейлисты
+play/torrents/*.torrent   Файлы метаданных раздач
 privacy.html, 404.html           Политика и страница ошибки
 CNAME                            Кастомный домен
 ```

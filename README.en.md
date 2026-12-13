@@ -27,8 +27,8 @@ assets/css/main.css              Styles, responsive layout, cinema mode
 assets/js/                       Player, playlist and collection logic
 assets/data/collections.json     Collection and playlist metadata
 assets/data/search-index.json    Search index
-assets/data/collections/*.m3u    Built-in playlists
-assets/data/torrents/*.torrent   Torrent metadata files
+play/*.m3u    Built-in playlists
+play/torrents/*.torrent   Torrent metadata files
 privacy.html, 404.html           Privacy policy and error page
 CNAME                            Custom domain
 ```

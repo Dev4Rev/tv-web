@@ -90,9 +90,9 @@
                  autocomplete="off" spellcheck="false"
                  aria-label="URL плейлиста">
           <label class="playlist-bar__attach" id="attachTorrentBtn"
-                 aria-label="Приложить торрент-файл" title="Приложить один торрент-файл">
+                 aria-label="Загрузить файл плейлиста или торрент" title="Загрузить .m3u/.m3u8/.json или .torrent">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.4 11.6-8.5 8.5a5 5 0 0 1-7.1-7.1l8.5-8.5a3.4 3.4 0 0 1 4.8 4.8l-8.5 8.5a1.8 1.8 0 0 1-2.5-2.5l7.8-7.8"/></svg>
-            <input type="file" id="torrentFileInput" accept=".torrent,application/x-bittorrent">
+            <input type="file" id="torrentFileInput" accept=".torrent,.m3u,.m3u8,.json,.txt,application/x-bittorrent,audio/x-mpegurl,application/vnd.apple.mpegurl,application/json,text/plain">
           </label>
         </div>
         <button type="button" class="playlist-bar__btn" id="loadBtn">
@@ -114,9 +114,9 @@
         </button>
         <div class="playlist-links-help__tip" id="playlistLinksHelpTip" role="tooltip" hidden>
           <strong>Тестовые ссылки</strong>
-          <p><b>M3U</b><code>https://tv.dev4rev.ru/assets/data/collections/open-animation.m3u</code></p>
+          <p><b>M3U</b><code>https://tv.dev4rev.ru/play/open-animation.m3u</code></p>
           <p><b>Magnet</b><code>magnet:?xt=urn:btih:08ada5a7a6183aae1e09d831df6748d566095a10&amp;dn=Sintel&amp;tr=wss%3A%2F%2Ftracker.webtorrent.dev&amp;ws=https%3A%2F%2Fwebtorrent.io%2Ftorrents%2F&amp;xs=https%3A%2F%2Fwebtorrent.io%2Ftorrents%2Fsintel.torrent</code></p>
-          <p><b>Torrent</b><code>https://tv.dev4rev.ru/assets/data/torrents/sintel.torrent</code></p>
+          <p><b>Torrent</b><code>https://tv.dev4rev.ru/play/torrents/sintel.torrent</code></p>
           <p class="playlist-links-help__note">В примерах — легальные раздачи и открытые фильмы. Прямые MP4/WebM/M3U8 добавляйте строками внутри плейлиста.</p>
         </div>
       </div>
@@ -488,6 +488,7 @@
   <footer>
     <div class="footer__inner">
       <span>© <span id="since">2023</span>–<span id="y"></span> dev4rev</span>
+      <a href="./make-playlist">Собрать плейлист</a>
       <a href="./privacy">Политика конфиденциальности</a>
       <a href="https://dev4rev.ru/">dev4rev.ru</a>
     </div>

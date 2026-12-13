@@ -77,15 +77,8 @@
   }
 
   function isReasonableContact(value) {
-    if (!value || value.length < 3 || value.length > 120) return false;
-    // email
-    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) return true;
-    // @nickname / @nickname (platform) / t.me/name / phone-like
-    if (/^@?[a-zA-Z0-9._-]{3,}(?:\s*\(.+\))?$/.test(value)) return true;
-    if (/^https?:\/\/t\.me\/[a-zA-Z0-9_]+\/?$/.test(value)) return true;
-    // allow "ник (платформа)" in unicode
-    if (/^[^\s].{2,}\s*\(.{2,}\)$/.test(value)) return true;
-    return false;
+    var v = String(value || '').trim();
+    return v.length >= 3 && v.length <= 120;
   }
 
   function getRateLeft() {
@@ -191,13 +184,11 @@
     if (payload.playlist_url) {
       if (!isValidHttpUrl(payload.playlist_url)) return setStatus('Ссылка на плейлист должна начинаться с https://', 'err');
       if (isShortenedUrl(payload.playlist_url)) return setStatus('Сокращённые ссылки не принимаются. Укажите прямую ссылку на плейлист.', 'err');
-      if (!looksLikePlaylistUrl(payload.playlist_url)) return setStatus('Для плейлиста нужна прямая ссылка на .m3u, .m3u8 или .xml.', 'err');
     }
 
-    if (!payload.media_url) return setStatus('Укажите ссылку на фото или видео с вашим участием.', 'err');
-    if (!isValidHttpUrl(payload.media_url)) return setStatus('Ссылка на фото/видео должна начинаться с https://', 'err');
+    if (!payload.media_url) return setStatus('Укажите ссылку на материал (фото/видео/пост/профиль).', 'err');
+    if (!isValidHttpUrl(payload.media_url)) return setStatus('Ссылка должна начинаться с https://', 'err');
     if (isShortenedUrl(payload.media_url)) return setStatus('Сокращённые ссылки не принимаются. Укажите прямую ссылку.', 'err');
-    if (!looksLikeMediaUrl(payload.media_url)) return setStatus('Укажите прямую ссылку на файл (mp4/webm/m3u8/jpg/png/webp) или публичную ссылку YouTube/VK/Rutube/Telegram.', 'err');
 
     if (payload.rights_confirmed !== 'yes') return setStatus('Нужно подтвердить права на материал и согласие на обработку заявки.', 'err');
 

@@ -52,67 +52,67 @@
         {
           "id": "ru-audience-tv",
           "name": "Россия · iptv-org",
-          "file": "./assets/data/collections/ru-iptvorg.m3u",
+          "file": "./play/ru-iptvorg.m3u",
           "count": 40
         },
         {
           "id": "ru-audience-ngrch",
           "name": "Россия · ngrch",
-          "file": "./assets/data/collections/ru-ngrch.m3u",
+          "file": "./play/ru-ngrch.m3u",
           "count": 40
         },
         {
           "id": "ru-audience-logan",
           "name": "Россия · LoganetX",
-          "file": "./assets/data/collections/ru-logan.m3u",
+          "file": "./play/ru-logan.m3u",
           "count": 40
         },
         {
           "id": "ru-audience-cis",
           "name": "СНГ · микс",
-          "file": "./assets/data/collections/cis-mix.m3u",
+          "file": "./play/cis-mix.m3u",
           "count": 40
         },
         {
           "id": "ru-audience-popular",
           "name": "Популярное ТВ",
-          "file": "./assets/data/collections/tv.m3u",
+          "file": "./play/tv.m3u",
           "count": 32
         },
         {
           "id": "ru-audience-movies",
           "name": "Кино",
-          "file": "./assets/data/collections/movies.m3u",
+          "file": "./play/movies.m3u",
           "count": 30
         },
         {
           "id": "ru-audience-cartoons",
           "name": "Мультфильмы",
-          "file": "./assets/data/collections/cartoons.m3u",
+          "file": "./play/cartoons.m3u",
           "count": 28
         },
         {
           "id": "ru-audience-sport",
           "name": "Спорт",
-          "file": "./assets/data/collections/sports.m3u",
+          "file": "./play/sports.m3u",
           "count": 30
         },
         {
           "id": "ru-audience-news",
           "name": "Новости",
-          "file": "./assets/data/collections/news.m3u",
+          "file": "./play/news.m3u",
           "count": 30
         },
         {
           "id": "ru-audience-music",
           "name": "Музыка",
-          "file": "./assets/data/collections/music.m3u",
+          "file": "./play/music.m3u",
           "count": 30
         },
         {
           "id": "ru-audience-extra",
           "name": "Дополнительные каналы",
-          "file": "./assets/data/collections/ru-extra.m3u",
+          "file": "./play/ru-extra.m3u",
           "count": 81,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Нелицензированные ретрансляции: только HTTPS, без токенов и паролей, доступность не гарантируется"
@@ -142,7 +142,7 @@
         {
           "id": "ya-v-tv",
           "name": "Я в телевизоре",
-          "file": "./assets/data/ya-v-tv/index.json",
+          "file": "./play/me-on-tv/index.json",
           "count": "1",
           "label": "каталог"
         }
@@ -171,7 +171,7 @@
         {
           "id": "franchise-shrek-full",
           "name": "Шрек — полные фильмы",
-          "file": "./assets/data/collections/shrek-full-unofficial.m3u",
+          "file": "./play/shrek-full-unofficial.m3u",
           "count": 4,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы 1–4 в русском дубляже: «Шрек», «Шрек 2», «Шрек 3» и «Шрек навсегда»"
@@ -179,7 +179,7 @@
         {
           "id": "franchise-harry-potter-full",
           "name": "Гарри Поттер — полные фильмы",
-          "file": "./assets/data/collections/harry-potter-full-unofficial.m3u",
+          "file": "./play/harry-potter-full-unofficial.m3u",
           "count": 8,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы 1–8 в русском дубляже: от «Философского камня» до «Даров смерти: часть 2»"
@@ -187,7 +187,7 @@
         {
           "id": "franchise-unofficial-torrents",
           "name": "Полные фильмы — торренты",
-          "file": "./assets/data/collections/franchise-unofficial-torrents.m3u",
+          "file": "./play/franchise-unofficial-torrents.m3u",
           "count": 4,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Торрент-раздачи с web-сидами: бутлег «Шрек 1–3», «Шрек 2» и «Шрек навсегда» с русским дубляжом, «Философский камень» в русской версии"
@@ -195,49 +195,49 @@
         {
           "id": "franchise-movies-world",
           "name": "Мировое кино",
-          "file": "./assets/data/collections/movies-world.m3u",
+          "file": "./play/movies-world.m3u",
           "count": 34,
           "note": "Киноканалы, где чаще всего идут экранизации и сиквелы"
         },
         {
           "id": "franchise-cartoons-world",
           "name": "Мультфильмы мира",
-          "file": "./assets/data/collections/cartoons-world.m3u",
+          "file": "./play/cartoons-world.m3u",
           "count": 34,
           "note": "Большие мультстудии и детские франшизы"
         },
         {
           "id": "franchise-family",
           "name": "Семейное кино",
-          "file": "./assets/data/collections/family-world.m3u",
+          "file": "./play/family-world.m3u",
           "count": 34,
           "note": "Приключения, фэнтези и семейные серии фильмов"
         },
         {
           "id": "franchise-series-world",
           "name": "Сериалы мира",
-          "file": "./assets/data/collections/series-world.m3u",
+          "file": "./play/series-world.m3u",
           "count": 19,
           "note": "Долгоиграющие сериальные истории"
         },
         {
           "id": "franchise-anime",
           "name": "Аниме и анимация",
-          "file": "./assets/data/collections/anime-world.m3u",
+          "file": "./play/anime-world.m3u",
           "count": 22,
           "note": "Японские анимационные франшизы"
         },
         {
           "id": "franchise-cartoons-ru",
           "name": "Мультфильмы · ngrch",
-          "file": "./assets/data/collections/cartoons-ngrch.m3u",
+          "file": "./play/cartoons-ngrch.m3u",
           "count": 40,
           "note": "Русскоязычные мультканалы, включая Disney XD"
         },
         {
           "id": "franchise-ice-age-full",
           "name": "Ледниковый период — полные фильмы",
-          "file": "./assets/data/collections/ice-age-full-unofficial.m3u",
+          "file": "./play/ice-age-full-unofficial.m3u",
           "count": 5,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Ледниковый период» 1–5. Источник: HTTPS-embed, воспроизводится в нашем плеере."
@@ -245,7 +245,7 @@
         {
           "id": "franchise-home-alone-full",
           "name": "Один дома — полные фильмы",
-          "file": "./assets/data/collections/home-alone-full-unofficial.m3u",
+          "file": "./play/home-alone-full-unofficial.m3u",
           "count": 5,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Один дома» 1–5. Источник: HTTPS-embed nextembed, воспроизводится в нашем плеере."
@@ -253,7 +253,7 @@
         {
           "id": "franchise-grinch-full",
           "name": "Гринч — полные фильмы",
-          "file": "./assets/data/collections/grinch-full-unofficial.m3u",
+          "file": "./play/grinch-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы: «Гринч — похититель Рождества» (2000) и «Гринч» (2018). Источник: HTTPS-embed nextembed."
@@ -261,7 +261,7 @@
         {
           "id": "franchise-frozen-full",
           "name": "Холодное сердце — полные фильмы",
-          "file": "./assets/data/collections/frozen-full-unofficial.m3u",
+          "file": "./play/frozen-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы: «Холодное сердце» (2013) и «Холодное сердце 2» (2019). Источник: HTTPS-embed nextembed."
@@ -269,7 +269,7 @@
         {
           "id": "franchise-klaus-full",
           "name": "Клаус — полный фильм",
-          "file": "./assets/data/collections/klaus-full-unofficial.m3u",
+          "file": "./play/klaus-full-unofficial.m3u",
           "count": 1,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальный полный фильм «Клаус» (2019). Источник: HTTPS-embed nextembed."
@@ -277,7 +277,7 @@
         {
           "id": "franchise-madagascar-full",
           "name": "Мадагаскар — полные фильмы",
-          "file": "./assets/data/collections/madagascar-full-unofficial.m3u",
+          "file": "./play/madagascar-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Мадагаскар» (2005) и «Мадагаскар 3» (2012). Источник: nextembed, воспроизводится в нашем плеере."
@@ -285,7 +285,7 @@
         {
           "id": "franchise-kung-fu-panda-full",
           "name": "Кунг-фу Панда — полные фильмы",
-          "file": "./assets/data/collections/kung-fu-panda-full-unofficial.m3u",
+          "file": "./play/kung-fu-panda-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Кунг-фу Панда» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -293,7 +293,7 @@
         {
           "id": "franchise-cars-full",
           "name": "Тачки — полные фильмы",
-          "file": "./assets/data/collections/cars-full-unofficial.m3u",
+          "file": "./play/cars-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Тачки» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -301,7 +301,7 @@
         {
           "id": "franchise-httyd-full",
           "name": "Как приручить дракона — полные фильмы",
-          "file": "./assets/data/collections/httyd-full-unofficial.m3u",
+          "file": "./play/httyd-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Как приручить дракона» 1–2. Источник: nextembed, воспроизводится в нашем плеере."
@@ -309,7 +309,7 @@
         {
           "id": "franchise-toy-story-full",
           "name": "История игрушек — полные фильмы",
-          "file": "./assets/data/collections/toy-story-full-unofficial.m3u",
+          "file": "./play/toy-story-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «История игрушек» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -317,7 +317,7 @@
         {
           "id": "franchise-monsters-inc-full",
           "name": "Корпорация монстров — полные фильмы",
-          "file": "./assets/data/collections/monsters-inc-full-unofficial.m3u",
+          "file": "./play/monsters-inc-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Корпорация монстров» и «Университет монстров». Источник: nextembed, воспроизводится в нашем плеере."
@@ -325,7 +325,7 @@
         {
           "id": "franchise-incredibles-full",
           "name": "Суперсемейка — полные фильмы",
-          "file": "./assets/data/collections/incredibles-full-unofficial.m3u",
+          "file": "./play/incredibles-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Суперсемейка» 1–2. Источник: nextembed, воспроизводится в нашем плеере."
@@ -333,7 +333,7 @@
         {
           "id": "franchise-nemo-full",
           "name": "В поисках Немо / Дори — полные фильмы",
-          "file": "./assets/data/collections/nemo-full-unofficial.m3u",
+          "file": "./play/nemo-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «В поисках Немо» и «В поисках Дори». Источник: nextembed, воспроизводится в нашем плеере."
@@ -341,7 +341,7 @@
         {
           "id": "franchise-spider-man-raimi-full",
           "name": "Человек-паук (Сэм Рэйми) — полные фильмы",
-          "file": "./assets/data/collections/spider-man-raimi-full-unofficial.m3u",
+          "file": "./play/spider-man-raimi-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Человек-паук» 1–3 (Сэм Рэйми). Источник: nextembed, воспроизводится в нашем плеере."
@@ -349,7 +349,7 @@
         {
           "id": "franchise-pirates-full",
           "name": "Пираты Карибского моря — полные фильмы",
-          "file": "./assets/data/collections/pirates-full-unofficial.m3u",
+          "file": "./play/pirates-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Пираты Карибского моря» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -357,7 +357,7 @@
         {
           "id": "franchise-pixar-2000s-full",
           "name": "Pixar 2000-х — полные фильмы",
-          "file": "./assets/data/collections/pixar-2000s-full-unofficial.m3u",
+          "file": "./play/pixar-2000s-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы Pixar: «Рататуй», «ВАЛЛ·И», «Вверх». Источник: nextembed, воспроизводится в нашем плеере."
@@ -365,7 +365,7 @@
         {
           "id": "franchise-dreamworks-disney-2000s-full",
           "name": "Анимация 2000-х — полные фильмы",
-          "file": "./assets/data/collections/dreamworks-disney-2000s-full-unofficial.m3u",
+          "file": "./play/dreamworks-disney-2000s-full-unofficial.m3u",
           "count": 5,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы: «Мегамозг», «Гадкий я», «Рапунцель», «Вольт», «Монстры против пришельцев». Источник: nextembed."
@@ -373,7 +373,7 @@
         {
           "id": "nostalgia-2000s-liveaction-full",
           "name": "Кино 2000-х: ностальгия — полные фильмы",
-          "file": "./assets/data/collections/nostalgia-2000s-liveaction-full-unofficial.m3u",
+          "file": "./play/nostalgia-2000s-liveaction-full-unofficial.m3u",
           "count": 8,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы-ностальгия: Железный человек, Трансформеры, Аватар, Чарли и шоколадная фабрика, Маска, Джуманджи, Пятый элемент, Мумия. Источник: nextembed."
@@ -400,19 +400,19 @@
         {
           "id": "tv-main",
           "name": "Популярное ТВ",
-          "file": "./assets/data/collections/tv.m3u",
+          "file": "./play/tv.m3u",
           "count": 32
         },
         {
           "id": "tv-org",
           "name": "Россия · iptv-org",
-          "file": "./assets/data/collections/ru-iptvorg.m3u",
+          "file": "./play/ru-iptvorg.m3u",
           "count": 40
         },
         {
           "id": "tv-world",
           "name": "Мир · Free-TV",
-          "file": "./assets/data/collections/world-mix.m3u",
+          "file": "./play/world-mix.m3u",
           "count": 34
         }
       ]
@@ -437,37 +437,37 @@
         {
           "id": "ru-org",
           "name": "Россия · iptv-org",
-          "file": "./assets/data/collections/ru-iptvorg.m3u",
+          "file": "./play/ru-iptvorg.m3u",
           "count": 40
         },
         {
           "id": "ru-ngrch",
           "name": "Россия · ngrch",
-          "file": "./assets/data/collections/ru-ngrch.m3u",
+          "file": "./play/ru-ngrch.m3u",
           "count": 40
         },
         {
           "id": "ru-logan",
           "name": "Россия · LoganetX",
-          "file": "./assets/data/collections/ru-logan.m3u",
+          "file": "./play/ru-logan.m3u",
           "count": 40
         },
         {
           "id": "by",
           "name": "Беларусь",
-          "file": "./assets/data/collections/by-iptvorg.m3u",
+          "file": "./play/by-iptvorg.m3u",
           "count": 17
         },
         {
           "id": "kz",
           "name": "Казахстан",
-          "file": "./assets/data/collections/kz-iptvorg.m3u",
+          "file": "./play/kz-iptvorg.m3u",
           "count": 25
         },
         {
           "id": "ua",
           "name": "Украина",
-          "file": "./assets/data/collections/ua-iptvorg.m3u",
+          "file": "./play/ua-iptvorg.m3u",
           "count": 25
         }
       ]
@@ -492,25 +492,25 @@
         {
           "id": "europe",
           "name": "Европа",
-          "file": "./assets/data/collections/world-europe.m3u",
+          "file": "./play/world-europe.m3u",
           "count": 34
         },
         {
           "id": "asia",
           "name": "Азия",
-          "file": "./assets/data/collections/world-asia.m3u",
+          "file": "./play/world-asia.m3u",
           "count": 34
         },
         {
           "id": "americas",
           "name": "Америка",
-          "file": "./assets/data/collections/world-americas.m3u",
+          "file": "./play/world-americas.m3u",
           "count": 34
         },
         {
           "id": "world-mix",
           "name": "Избранное · Free-TV",
-          "file": "./assets/data/collections/world-mix.m3u",
+          "file": "./play/world-mix.m3u",
           "count": 34
         }
       ]
@@ -533,25 +533,25 @@
         {
           "id": "cartoon-main",
           "name": "Мультфильмы",
-          "file": "./assets/data/collections/cartoons.m3u",
+          "file": "./play/cartoons.m3u",
           "count": 28
         },
         {
           "id": "cartoon-ngrch",
           "name": "Мультфильмы · ngrch",
-          "file": "./assets/data/collections/cartoons-ngrch.m3u",
+          "file": "./play/cartoons-ngrch.m3u",
           "count": 40
         },
         {
           "id": "cartoon-world",
           "name": "Мультфильмы мира",
-          "file": "./assets/data/collections/cartoons-world.m3u",
+          "file": "./play/cartoons-world.m3u",
           "count": 34
         },
         {
           "id": "franchise-madagascar-full",
           "name": "Мадагаскар — полные фильмы",
-          "file": "./assets/data/collections/madagascar-full-unofficial.m3u",
+          "file": "./play/madagascar-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Мадагаскар» (2005) и «Мадагаскар 3» (2012). Источник: nextembed, воспроизводится в нашем плеере."
@@ -559,7 +559,7 @@
         {
           "id": "franchise-kung-fu-panda-full",
           "name": "Кунг-фу Панда — полные фильмы",
-          "file": "./assets/data/collections/kung-fu-panda-full-unofficial.m3u",
+          "file": "./play/kung-fu-panda-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Кунг-фу Панда» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -567,7 +567,7 @@
         {
           "id": "franchise-cars-full",
           "name": "Тачки — полные фильмы",
-          "file": "./assets/data/collections/cars-full-unofficial.m3u",
+          "file": "./play/cars-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Тачки» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -575,7 +575,7 @@
         {
           "id": "franchise-httyd-full",
           "name": "Как приручить дракона — полные фильмы",
-          "file": "./assets/data/collections/httyd-full-unofficial.m3u",
+          "file": "./play/httyd-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Как приручить дракона» 1–2. Источник: nextembed, воспроизводится в нашем плеере."
@@ -583,7 +583,7 @@
         {
           "id": "franchise-toy-story-full",
           "name": "История игрушек — полные фильмы",
-          "file": "./assets/data/collections/toy-story-full-unofficial.m3u",
+          "file": "./play/toy-story-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «История игрушек» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -591,7 +591,7 @@
         {
           "id": "franchise-monsters-inc-full",
           "name": "Корпорация монстров — полные фильмы",
-          "file": "./assets/data/collections/monsters-inc-full-unofficial.m3u",
+          "file": "./play/monsters-inc-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Корпорация монстров» и «Университет монстров». Источник: nextembed, воспроизводится в нашем плеере."
@@ -599,7 +599,7 @@
         {
           "id": "franchise-incredibles-full",
           "name": "Суперсемейка — полные фильмы",
-          "file": "./assets/data/collections/incredibles-full-unofficial.m3u",
+          "file": "./play/incredibles-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Суперсемейка» 1–2. Источник: nextembed, воспроизводится в нашем плеере."
@@ -607,7 +607,7 @@
         {
           "id": "franchise-nemo-full",
           "name": "В поисках Немо / Дори — полные фильмы",
-          "file": "./assets/data/collections/nemo-full-unofficial.m3u",
+          "file": "./play/nemo-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «В поисках Немо» и «В поисках Дори». Источник: nextembed, воспроизводится в нашем плеере."
@@ -615,7 +615,7 @@
         {
           "id": "franchise-pixar-2000s-full",
           "name": "Pixar 2000-х — полные фильмы",
-          "file": "./assets/data/collections/pixar-2000s-full-unofficial.m3u",
+          "file": "./play/pixar-2000s-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы Pixar: «Рататуй», «ВАЛЛ·И», «Вверх». Источник: nextembed, воспроизводится в нашем плеере."
@@ -623,7 +623,7 @@
         {
           "id": "franchise-dreamworks-disney-2000s-full",
           "name": "Анимация 2000-х — полные фильмы",
-          "file": "./assets/data/collections/dreamworks-disney-2000s-full-unofficial.m3u",
+          "file": "./play/dreamworks-disney-2000s-full-unofficial.m3u",
           "count": 5,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы: «Мегамозг», «Гадкий я», «Рапунцель», «Вольт», «Монстры против пришельцев». Источник: nextembed."
@@ -649,19 +649,19 @@
         {
           "id": "kids-main",
           "name": "Детские каналы",
-          "file": "./assets/data/collections/kids.m3u",
+          "file": "./play/kids.m3u",
           "count": 30
         },
         {
           "id": "kids-world",
           "name": "Детское ТВ мира",
-          "file": "./assets/data/collections/kids-world.m3u",
+          "file": "./play/kids-world.m3u",
           "count": 34
         },
         {
           "id": "kids-cartoon",
           "name": "Мультфильмы · ngrch",
-          "file": "./assets/data/collections/cartoons-ngrch.m3u",
+          "file": "./play/cartoons-ngrch.m3u",
           "count": 40
         }
       ],
@@ -691,25 +691,25 @@
         {
           "id": "family",
           "name": "Семейное кино",
-          "file": "./assets/data/collections/family-world.m3u",
+          "file": "./play/family-world.m3u",
           "count": 34
         },
         {
           "id": "family-cartoon",
           "name": "Мультфильмы мира",
-          "file": "./assets/data/collections/cartoons-world.m3u",
+          "file": "./play/cartoons-world.m3u",
           "count": 34
         },
         {
           "id": "family-movies",
           "name": "Фильмы",
-          "file": "./assets/data/collections/movies.m3u",
+          "file": "./play/movies.m3u",
           "count": 30
         },
         {
           "id": "franchise-madagascar-full",
           "name": "Мадагаскар — полные фильмы",
-          "file": "./assets/data/collections/madagascar-full-unofficial.m3u",
+          "file": "./play/madagascar-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Мадагаскар» (2005) и «Мадагаскар 3» (2012). Источник: nextembed, воспроизводится в нашем плеере."
@@ -717,7 +717,7 @@
         {
           "id": "franchise-kung-fu-panda-full",
           "name": "Кунг-фу Панда — полные фильмы",
-          "file": "./assets/data/collections/kung-fu-panda-full-unofficial.m3u",
+          "file": "./play/kung-fu-panda-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Кунг-фу Панда» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -725,7 +725,7 @@
         {
           "id": "franchise-cars-full",
           "name": "Тачки — полные фильмы",
-          "file": "./assets/data/collections/cars-full-unofficial.m3u",
+          "file": "./play/cars-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Тачки» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -733,7 +733,7 @@
         {
           "id": "franchise-httyd-full",
           "name": "Как приручить дракона — полные фильмы",
-          "file": "./assets/data/collections/httyd-full-unofficial.m3u",
+          "file": "./play/httyd-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Как приручить дракона» 1–2. Источник: nextembed, воспроизводится в нашем плеере."
@@ -741,7 +741,7 @@
         {
           "id": "franchise-toy-story-full",
           "name": "История игрушек — полные фильмы",
-          "file": "./assets/data/collections/toy-story-full-unofficial.m3u",
+          "file": "./play/toy-story-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «История игрушек» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -749,7 +749,7 @@
         {
           "id": "franchise-monsters-inc-full",
           "name": "Корпорация монстров — полные фильмы",
-          "file": "./assets/data/collections/monsters-inc-full-unofficial.m3u",
+          "file": "./play/monsters-inc-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Корпорация монстров» и «Университет монстров». Источник: nextembed, воспроизводится в нашем плеере."
@@ -757,7 +757,7 @@
         {
           "id": "franchise-incredibles-full",
           "name": "Суперсемейка — полные фильмы",
-          "file": "./assets/data/collections/incredibles-full-unofficial.m3u",
+          "file": "./play/incredibles-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Суперсемейка» 1–2. Источник: nextembed, воспроизводится в нашем плеере."
@@ -765,7 +765,7 @@
         {
           "id": "franchise-nemo-full",
           "name": "В поисках Немо / Дори — полные фильмы",
-          "file": "./assets/data/collections/nemo-full-unofficial.m3u",
+          "file": "./play/nemo-full-unofficial.m3u",
           "count": 2,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «В поисках Немо» и «В поисках Дори». Источник: nextembed, воспроизводится в нашем плеере."
@@ -773,7 +773,7 @@
         {
           "id": "franchise-pixar-2000s-full",
           "name": "Pixar 2000-х — полные фильмы",
-          "file": "./assets/data/collections/pixar-2000s-full-unofficial.m3u",
+          "file": "./play/pixar-2000s-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы Pixar: «Рататуй», «ВАЛЛ·И», «Вверх». Источник: nextembed, воспроизводится в нашем плеере."
@@ -781,7 +781,7 @@
         {
           "id": "franchise-dreamworks-disney-2000s-full",
           "name": "Анимация 2000-х — полные фильмы",
-          "file": "./assets/data/collections/dreamworks-disney-2000s-full-unofficial.m3u",
+          "file": "./play/dreamworks-disney-2000s-full-unofficial.m3u",
           "count": 5,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы: «Мегамозг», «Гадкий я», «Рапунцель», «Вольт», «Монстры против пришельцев». Источник: nextembed."
@@ -789,7 +789,7 @@
         {
           "id": "nostalgia-2000s-liveaction-full",
           "name": "Кино 2000-х: ностальгия — полные фильмы",
-          "file": "./assets/data/collections/nostalgia-2000s-liveaction-full-unofficial.m3u",
+          "file": "./play/nostalgia-2000s-liveaction-full-unofficial.m3u",
           "count": 8,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы-ностальгия: Железный человек, Трансформеры, Аватар, Чарли и шоколадная фабрика, Маска, Джуманджи, Пятый элемент, Мумия. Источник: nextembed."
@@ -815,25 +815,25 @@
         {
           "id": "movies-main",
           "name": "Кино-каналы",
-          "file": "./assets/data/collections/movies.m3u",
+          "file": "./play/movies.m3u",
           "count": 30
         },
         {
           "id": "movies-world",
           "name": "Мировое кино",
-          "file": "./assets/data/collections/movies-world.m3u",
+          "file": "./play/movies-world.m3u",
           "count": 34
         },
         {
           "id": "movies-vod",
           "name": "Кино · Free-TV",
-          "file": "./assets/data/collections/world-mix.m3u",
+          "file": "./play/world-mix.m3u",
           "count": 34
         },
         {
           "id": "franchise-spider-man-raimi-full",
           "name": "Человек-паук (Сэм Рэйми) — полные фильмы",
-          "file": "./assets/data/collections/spider-man-raimi-full-unofficial.m3u",
+          "file": "./play/spider-man-raimi-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Человек-паук» 1–3 (Сэм Рэйми). Источник: nextembed, воспроизводится в нашем плеере."
@@ -841,7 +841,7 @@
         {
           "id": "franchise-pirates-full",
           "name": "Пираты Карибского моря — полные фильмы",
-          "file": "./assets/data/collections/pirates-full-unofficial.m3u",
+          "file": "./play/pirates-full-unofficial.m3u",
           "count": 3,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы «Пираты Карибского моря» 1–3. Источник: nextembed, воспроизводится в нашем плеере."
@@ -849,7 +849,7 @@
         {
           "id": "nostalgia-2000s-liveaction-full",
           "name": "Кино 2000-х: ностальгия — полные фильмы",
-          "file": "./assets/data/collections/nostalgia-2000s-liveaction-full-unofficial.m3u",
+          "file": "./play/nostalgia-2000s-liveaction-full-unofficial.m3u",
           "count": 8,
           "label": "НЕОФИЦИАЛЬНО",
           "note": "Неофициальные полные фильмы-ностальгия: Железный человек, Трансформеры, Аватар, Чарли и шоколадная фабрика, Маска, Джуманджи, Пятый элемент, Мумия. Источник: nextembed."
@@ -874,13 +874,13 @@
         {
           "id": "series-main",
           "name": "Сериалы",
-          "file": "./assets/data/collections/series.m3u",
+          "file": "./play/series.m3u",
           "count": 30
         },
         {
           "id": "series-world",
           "name": "Сериалы мира",
-          "file": "./assets/data/collections/series-world.m3u",
+          "file": "./play/series-world.m3u",
           "count": 19
         }
       ]
@@ -904,19 +904,19 @@
         {
           "id": "anime",
           "name": "Аниме и анимация",
-          "file": "./assets/data/collections/anime-world.m3u",
+          "file": "./play/anime-world.m3u",
           "count": 22
         },
         {
           "id": "jp",
           "name": "Япония · iptv-org",
-          "file": "./assets/data/collections/jp-iptvorg.m3u",
+          "file": "./play/jp-iptvorg.m3u",
           "count": 24
         },
         {
           "id": "anime-asia",
           "name": "Азия",
-          "file": "./assets/data/collections/world-asia.m3u",
+          "file": "./play/world-asia.m3u",
           "count": 34
         }
       ]
@@ -941,19 +941,19 @@
         {
           "id": "sports-main",
           "name": "Спорт",
-          "file": "./assets/data/collections/sports.m3u",
+          "file": "./play/sports.m3u",
           "count": 30
         },
         {
           "id": "sports-world",
           "name": "Спорт мира",
-          "file": "./assets/data/collections/sports-world.m3u",
+          "file": "./play/sports-world.m3u",
           "count": 34
         },
         {
           "id": "sports-org",
           "name": "Спорт · iptv-org",
-          "file": "./assets/data/collections/sports-iptvorg.m3u",
+          "file": "./play/sports-iptvorg.m3u",
           "count": 34
         }
       ]
@@ -976,19 +976,19 @@
         {
           "id": "news-main",
           "name": "Новости",
-          "file": "./assets/data/collections/news.m3u",
+          "file": "./play/news.m3u",
           "count": 30
         },
         {
           "id": "news-world",
           "name": "Новости мира",
-          "file": "./assets/data/collections/news-world.m3u",
+          "file": "./play/news-world.m3u",
           "count": 34
         },
         {
           "id": "news-org",
           "name": "Новости · эфир",
-          "file": "./assets/data/collections/world-mix.m3u",
+          "file": "./play/world-mix.m3u",
           "count": 34
         }
       ]
@@ -1012,19 +1012,19 @@
         {
           "id": "music-main",
           "name": "Музыка",
-          "file": "./assets/data/collections/music.m3u",
+          "file": "./play/music.m3u",
           "count": 30
         },
         {
           "id": "music-ngrch",
           "name": "Музыка · ngrch",
-          "file": "./assets/data/collections/music-ngrch.m3u",
+          "file": "./play/music-ngrch.m3u",
           "count": 40
         },
         {
           "id": "music-world",
           "name": "Музыка мира",
-          "file": "./assets/data/collections/music-world.m3u",
+          "file": "./play/music-world.m3u",
           "count": 34
         }
       ]
@@ -1048,13 +1048,13 @@
         {
           "id": "doc-main",
           "name": "Документальные",
-          "file": "./assets/data/collections/documentary.m3u",
+          "file": "./play/documentary.m3u",
           "count": 30
         },
         {
           "id": "doc-world",
           "name": "Документальные мира",
-          "file": "./assets/data/collections/doc-world.m3u",
+          "file": "./play/doc-world.m3u",
           "count": 34
         }
       ]
@@ -1078,13 +1078,13 @@
         {
           "id": "ent-main",
           "name": "Развлечения",
-          "file": "./assets/data/collections/entertainment.m3u",
+          "file": "./play/entertainment.m3u",
           "count": 30
         },
         {
           "id": "ent-world",
           "name": "Шоу мира",
-          "file": "./assets/data/collections/ent-world.m3u",
+          "file": "./play/ent-world.m3u",
           "count": 34
         }
       ]
@@ -1108,13 +1108,13 @@
         {
           "id": "classic-main",
           "name": "Классика",
-          "file": "./assets/data/collections/classic.m3u",
+          "file": "./play/classic.m3u",
           "count": 14
         },
         {
           "id": "classic-world",
           "name": "Классика мира",
-          "file": "./assets/data/collections/classic-world.m3u",
+          "file": "./play/classic-world.m3u",
           "count": 30
         }
       ]
@@ -1138,13 +1138,13 @@
         {
           "id": "comedy-main",
           "name": "Комедии",
-          "file": "./assets/data/collections/comedy.m3u",
+          "file": "./play/comedy.m3u",
           "count": 14
         },
         {
           "id": "comedy-world",
           "name": "Комедии мира",
-          "file": "./assets/data/collections/comedy-world.m3u",
+          "file": "./play/comedy-world.m3u",
           "count": 16
         }
       ]
@@ -1169,19 +1169,19 @@
         {
           "id": "ny-main",
           "name": "Новогоднее кино",
-          "file": "./assets/data/collections/new-year.m3u",
+          "file": "./play/new-year.m3u",
           "count": 18
         },
         {
           "id": "ny-family",
           "name": "Семейное кино",
-          "file": "./assets/data/collections/family-world.m3u",
+          "file": "./play/family-world.m3u",
           "count": 34
         },
         {
           "id": "ny-cartoon",
           "name": "Мультфильмы",
-          "file": "./assets/data/collections/cartoons.m3u",
+          "file": "./play/cartoons.m3u",
           "count": 28
         }
       ],
@@ -1211,19 +1211,19 @@
         {
           "id": "val-main",
           "name": "О любви",
-          "file": "./assets/data/collections/valentine.m3u",
+          "file": "./play/valentine.m3u",
           "count": 16
         },
         {
           "id": "val-movies",
           "name": "Мировое кино",
-          "file": "./assets/data/collections/movies-world.m3u",
+          "file": "./play/movies-world.m3u",
           "count": 34
         },
         {
           "id": "val-music",
           "name": "Музыка",
-          "file": "./assets/data/collections/music.m3u",
+          "file": "./play/music.m3u",
           "count": 30
         }
       ],
@@ -1254,19 +1254,19 @@
         {
           "id": "def-main",
           "name": "Мужское кино",
-          "file": "./assets/data/collections/defender.m3u",
+          "file": "./play/defender.m3u",
           "count": 16
         },
         {
           "id": "def-movies",
           "name": "Боевики и кино",
-          "file": "./assets/data/collections/movies.m3u",
+          "file": "./play/movies.m3u",
           "count": 30
         },
         {
           "id": "def-sport",
           "name": "Спорт",
-          "file": "./assets/data/collections/sports.m3u",
+          "file": "./play/sports.m3u",
           "count": 30
         }
       ],
@@ -1297,19 +1297,19 @@
         {
           "id": "women-main",
           "name": "Кино для всех",
-          "file": "./assets/data/collections/women.m3u",
+          "file": "./play/women.m3u",
           "count": 16
         },
         {
           "id": "women-family",
           "name": "Семейное кино",
-          "file": "./assets/data/collections/family-world.m3u",
+          "file": "./play/family-world.m3u",
           "count": 34
         },
         {
           "id": "women-comedy",
           "name": "Комедии",
-          "file": "./assets/data/collections/comedy.m3u",
+          "file": "./play/comedy.m3u",
           "count": 14
         }
       ],
@@ -1340,19 +1340,19 @@
         {
           "id": "victory-main",
           "name": "Кино о войне",
-          "file": "./assets/data/collections/victory.m3u",
+          "file": "./play/victory.m3u",
           "count": 13
         },
         {
           "id": "victory-doc",
           "name": "Документальные",
-          "file": "./assets/data/collections/documentary.m3u",
+          "file": "./play/documentary.m3u",
           "count": 30
         },
         {
           "id": "victory-classic",
           "name": "Классика кино",
-          "file": "./assets/data/collections/classic.m3u",
+          "file": "./play/classic.m3u",
           "count": 14
         }
       ],
@@ -1383,19 +1383,19 @@
         {
           "id": "hw-main",
           "name": "Ужасы",
-          "file": "./assets/data/collections/halloween.m3u",
+          "file": "./play/halloween.m3u",
           "count": 12
         },
         {
           "id": "hw-series",
           "name": "Сериалы и драмы",
-          "file": "./assets/data/collections/series-world.m3u",
+          "file": "./play/series-world.m3u",
           "count": 19
         },
         {
           "id": "hw-movies",
           "name": "Кино",
-          "file": "./assets/data/collections/movies-world.m3u",
+          "file": "./play/movies-world.m3u",
           "count": 34
         }
       ],
@@ -1426,7 +1426,7 @@
         {
           "id": "open-animation",
           "name": "Открытая анимация",
-          "file": "./assets/data/collections/open-animation.m3u",
+          "file": "./play/open-animation.m3u",
           "count": 18,
           "label": "ОТКРЫТОЕ КИНО",
           "note": "Классические мультфильмы и рисованная анимация: общественное достояние и CC0. Прямые HTTPS-MP4, воспроизводятся в нашем плеере."
@@ -1434,7 +1434,7 @@
         {
           "id": "open-fantasy",
           "name": "Фантастика и приключения",
-          "file": "./assets/data/collections/open-fantasy.m3u",
+          "file": "./play/open-fantasy.m3u",
           "count": 14,
           "label": "ОТКРЫТОЕ КИНО",
           "note": "Ранняя фантастика, космос и приключения из общественного достояния. Прямые HTTPS-MP4, не требуют стороннего плеера."
@@ -1442,7 +1442,7 @@
         {
           "id": "open-family",
           "name": "Семейное кино и мультфильмы",
-          "file": "./assets/data/collections/open-family.m3u",
+          "file": "./play/open-family.m3u",
           "count": 12,
           "label": "ОТКРЫТОЕ КИНО",
           "note": "Лёгкие мультфильмы, короткие истории и семейная классика: PD и CC0. Всё воспроизводится прямо в нашем плеере."
@@ -1450,7 +1450,7 @@
         {
           "id": "open-classics",
           "name": "Классика кино",
-          "file": "./assets/data/collections/open-classics.m3u",
+          "file": "./play/open-classics.m3u",
           "count": 16,
           "label": "ОТКРЫТОЕ КИНО",
           "note": "Знаковые фильмы немого и раннего звукового кино: общественное достояние и CC0. Прямые MP4, без iframe и сторонних плееров."
@@ -1458,7 +1458,7 @@
         {
           "id": "open-shorts",
           "name": "Короткометражки и ранняя анимация",
-          "file": "./assets/data/collections/open-shorts.m3u",
+          "file": "./play/open-shorts.m3u",
           "count": 12,
           "label": "ОТКРЫТОЕ КИНО",
           "note": "Короткие немые фильмы, трюковые съёмки и ранняя анимация: PD и CC0. Лёгкие MP4 для быстрого просмотра в плеере."
@@ -1485,7 +1485,7 @@
         {
           "id": "open-torrents-demo",
           "name": "Открытые фильмы",
-          "file": "./assets/data/collections/open-torrents.m3u",
+          "file": "./play/open-torrents.m3u",
           "count": 3,
           "note": "Sintel, Tears of Steel и Big Buck Bunny — легальные раздачи с web-сидами"
         }

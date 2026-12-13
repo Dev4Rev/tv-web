@@ -104,6 +104,7 @@
       clearTimeout(watchdogTimer);
       watchdogTimer = null;
     }
+    clearEmbed();
     stopTorrentPeerTimer();
     if (hls) {
       try { hls.stopLoad(); } catch (e) {}
@@ -439,6 +440,106 @@
     return tryNext(null);
   }
 
+  var embedFrame = null;
+  var embedMode = false;
+
+  function getEmbedFrame() {
+    if (embedFrame && embedFrame.isConnected) return embedFrame;
+    embedFrame = document.getElementById('embedFrame');
+    if (embedFrame) return embedFrame;
+    var wrap = document.getElementById('playerWrap');
+    if (!wrap) return null;
+    embedFrame = document.createElement('iframe');
+    embedFrame.id = 'embedFrame';
+    embedFrame.className = 'player__embed';
+    embedFrame.setAttribute('title', 'Встроенный плеер');
+    embedFrame.setAttribute('loading', 'lazy');
+    embedFrame.setAttribute('allow', 'autoplay; fullscreen; picture-in-picture; encrypted-media; clipboard-write');
+    embedFrame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    embedFrame.setAttribute('allowfullscreen', '');
+    embedFrame.hidden = true;
+    wrap.appendChild(embedFrame);
+    return embedFrame;
+  }
+
+  function setEmbedMode(on) {
+    embedMode = !!on;
+    var wrap = document.getElementById('playerWrap');
+    var frame = getEmbedFrame();
+    if (wrap) wrap.classList.toggle('is-embed', embedMode);
+    if (video) video.hidden = embedMode;
+    if (frame) frame.hidden = !embedMode;
+    var controls = document.getElementById('videoControls');
+    var bigPlay = document.getElementById('bigPlayBtn');
+    if (controls) controls.style.display = embedMode ? 'none' : '';
+    if (bigPlay && embedMode) bigPlay.hidden = true;
+  }
+
+  function clearEmbed() {
+    var frame = getEmbedFrame();
+    if (frame) {
+      try { frame.src = 'about:blank'; } catch (e) {}
+      frame.hidden = true;
+    }
+    setEmbedMode(false);
+  }
+
+  function parseSocialEmbed(url) {
+    var raw = normalizeUrl(url);
+    if (!raw) return null;
+    var u;
+    try { u = new URL(raw); } catch (e) { return null; }
+    var host = (u.hostname || '').toLowerCase().replace(/^www\./, '');
+    var path = u.pathname || '';
+    var m;
+
+    // YouTube
+    if (host === 'youtu.be') {
+      m = path.match(/^\/([A-Za-z0-9_-]{6,})/);
+      if (m) return { provider: 'youtube', url: 'https://www.youtube.com/embed/' + m[1] + '?autoplay=1&rel=0&modestbranding=1&playsinline=1' };
+    }
+    if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtube-nocookie.com') {
+      if (path === '/watch') {
+        var v = u.searchParams.get('v');
+        if (v) return { provider: 'youtube', url: 'https://www.youtube.com/embed/' + encodeURIComponent(v) + '?autoplay=1&rel=0&modestbranding=1&playsinline=1' };
+      }
+      m = path.match(/^\/(?:shorts|embed|live)\/([A-Za-z0-9_-]{6,})/);
+      if (m) return { provider: 'youtube', url: 'https://www.youtube.com/embed/' + m[1] + '?autoplay=1&rel=0&modestbranding=1&playsinline=1' };
+    }
+
+    // VK Video
+    if (host === 'vk.com' || host === 'vkvideo.ru' || host === 'm.vk.com') {
+      m = path.match(/video(-?\d+)_(\d+)/);
+      if (m) {
+        var hash = u.searchParams.get('hash') || u.searchParams.get('uh') || u.searchParams.get('sh');
+        var t = u.searchParams.get('t');
+        var embed = 'https://vkvideo.ru/video_ext.php?oid=' + encodeURIComponent(m[1]) + '&id=' + encodeURIComponent(m[2]) + '&autoplay=1&hd=2';
+        if (hash) embed += '&hash=' + encodeURIComponent(hash);
+        if (t) embed += '&t=' + encodeURIComponent(t);
+        return { provider: 'vk', url: embed };
+      }
+      if (path.indexOf('/video_ext.php') === 0) {
+        return { provider: 'vk', url: raw };
+      }
+    }
+
+    // Rutube
+    if (host === 'rutube.ru') {
+      m = path.match(/\/video\/([a-f0-9]{32})/i) || path.match(/\/play\/embed\/([a-f0-9]{32})/i);
+      if (m) return { provider: 'rutube', url: 'https://rutube.ru/play/embed/' + m[1] + '/?autoplay=1' };
+    }
+
+    // Telegram public post
+    if (host === 't.me' || host === 'telegram.me') {
+      m = path.match(/^\/([A-Za-z0-9_+]{4,})\/(\d+)/);
+      if (m && m[1].toLowerCase() !== 's') {
+        return { provider: 'telegram', url: 'https://t.me/' + encodeURIComponent(m[1]) + '/' + encodeURIComponent(m[2]) + '?embed=1' };
+      }
+    }
+
+    return null;
+  }
+
   function play(source, idx) {
     if (!video) return;
 
@@ -470,7 +571,31 @@
       return;
     }
 
-    showOverlay('Загружаем канал…');
+    var embed = parseSocialEmbed(url);
+    if (embed) {
+      currentFormat = 'embed';
+      var frame = getEmbedFrame();
+      if (!frame) {
+        failCurrent('Не удалось открыть встроенный плеер.', token);
+        return;
+      }
+      showOverlay('Загрузка видео…');
+      frame.onload = function () {
+        if (!isActual(token)) return;
+        hideOverlay();
+      };
+      frame.onerror = function () {
+        if (!isActual(token)) return;
+        failCurrent('Не удалось загрузить встроенный плеер. Откройте ссылку в источнике.', token);
+      };
+      setEmbedMode(true);
+      frame.src = embed.url;
+      // У некоторых провайдеров onload не даёт полезного сигнала — убираем оверлей по таймеру.
+      setTimeout(function () { if (isActual(token)) hideOverlay(); }, 1800);
+      return;
+    }
+
+    showOverlay('Загрузка канала…');
 
     resolveEmbed(url).then(function (resolved) {
       if (!isActual(token)) return;

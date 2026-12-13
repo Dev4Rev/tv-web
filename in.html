@@ -85,16 +85,16 @@
 
           <label class="join-form__field">
             <span class="join-form__label join-form__label-row">
-              <span>Ссылка на фото/видео с вашим участием для вставки в стрим <span class="join-form__req">*</span></span>
-              <button type="button" class="join-form__help" id="mediaHelpBtn" aria-expanded="false" aria-controls="mediaHelp" aria-label="Поддерживаемые форматы ссылок">?</button>
+              <span>Ссылка на фото/видео или пост с вашим участием <span class="join-form__req">*</span></span>
+              <button type="button" class="join-form__help" id="mediaHelpBtn" aria-expanded="false" aria-controls="mediaHelp" aria-label="Какие ссылки подходят">?</button>
             </span>
             <input class="join-form__input" type="url" name="media_url" required maxlength="500" inputmode="url" placeholder="https://...">
             <div class="join-form__help-box" id="mediaHelp" hidden>
-              <strong>Поддерживаемые форматы ссылок</strong>
+              <strong>Какие ссылки подходят</strong>
               <ul>
-                <li>Прямые HTTPS-ссылки на файл: <code>.mp4</code>, <code>.webm</code>, <code>.m3u8</code>, <code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.webp</code>.</li>
-                <li>Публичные ссылки на страницы/посты с материалом: YouTube, VK Video, Telegram (публичный пост/канал), Rutube.</li>
-                <li>Ссылка должна открываться без входа в аккаунт и без платной подписки.</li>
+                <li>Ссылка на пост/страницу с вашим видео или фото: VK, Rutube, YouTube, Telegram, Instagram, Threads, X и т.п.</li>
+                <li>Прямая HTTPS-ссылка на файл тоже подходит: <code>.mp4</code>, <code>.webm</code>, <code>.m3u8</code>, <code>.jpg</code>, <code>.png</code>, <code>.webp</code>.</li>
+                <li>Ссылка должна открываться без входа в аккаунт.</li>
                 <li>Сокращённые ссылки не принимаются: <code>bit.ly</code>, <code>t.me/+...</code> инвайты, <code>clck.ru</code>, <code>goo.gl</code>, <code>tinyurl.com</code> и похожие.</li>
               </ul>
             </div>
@@ -144,6 +144,7 @@
     <footer class="page-footer">
       <div class="page-footer__inner">
         <span>© <span id="since">2023</span>–<span id="y"></span> dev4rev</span>
+      <a href="./make-playlist">Собрать плейлист</a>
         <a href="./privacy">Политика конфиденциальности</a>
         <a href="https://dev4rev.ru/">dev4rev.ru</a>
       </div>

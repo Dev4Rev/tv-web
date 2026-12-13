@@ -19,6 +19,7 @@
   var durationEl = null;
   var muteBtn = null;
   var fullscreenBtn = null;
+  var fsTopBtn = null;
   var pipBtn = null;
   var hideTimer = null;
 
@@ -40,7 +41,8 @@
   }
 
   function isEmbed() {
-    return false;
+    var wrapEl = document.getElementById('playerWrap');
+    return !!(wrapEl && wrapEl.classList.contains('is-embed'));
   }
 
   function hasMedia() {
@@ -186,7 +188,7 @@
     wrap.classList.remove('is-controls-hidden');
     if (hideTimer) clearTimeout(hideTimer);
     hideTimer = setTimeout(function () {
-      if (!video || video.paused) return;
+      if (!isEmbed() && (!video || video.paused)) return;
       wrap.classList.add('is-controls-hidden');
     }, HIDE_DELAY);
   }
@@ -417,6 +419,12 @@
     ['mousemove', 'mousedown', 'touchstart'].forEach(function (ev) {
       wrap.addEventListener(ev, showControls, { passive: true });
     });
+    var embedReveal = document.getElementById('embedReveal');
+    if (embedReveal) {
+      ['mousemove', 'mouseenter', 'touchstart', 'pointerdown', 'click'].forEach(function (ev) {
+        embedReveal.addEventListener(ev, showControls, { passive: true });
+      });
+    }
 
     window.addEventListener('resize', updateRotateHint);
     window.addEventListener('orientationchange', function () {
@@ -481,6 +489,8 @@
     durationEl = document.getElementById('duration');
     muteBtn = document.getElementById('muteBtn');
     fullscreenBtn = document.getElementById('fullscreenBtn');
+    fsTopBtn = document.getElementById('fsTopBtn');
+    if (fsTopBtn) fsTopBtn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); toggleFullscreen(); });
     pipBtn = document.getElementById('pipBtn');
 
     if (!wrap || !video) return;

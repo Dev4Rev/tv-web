@@ -8,7 +8,7 @@
       "count": 1,
       "ci": "ya-v-tv",
       "cn": "Я в телевизоре",
-      "file": "./assets/data/ya-v-tv/index.json"
+      "file": "./play/me-on-tv/index.json"
     },
     {
       "id": "open-torrents-demo",
@@ -17,7 +17,7 @@
       "count": 3,
       "ci": "open-torrents",
       "cn": "Открытое кино · торренты",
-      "file": "./assets/data/collections/open-torrents.m3u"
+      "file": "./play/open-torrents.m3u"
     },
     {
       "id": "ru-audience-tv",
@@ -26,7 +26,7 @@
       "count": 40,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/ru-iptvorg.m3u"
+      "file": "./play/ru-iptvorg.m3u"
     },
     {
       "id": "ru-audience-ngrch",
@@ -35,7 +35,7 @@
       "count": 40,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/ru-ngrch.m3u"
+      "file": "./play/ru-ngrch.m3u"
     },
     {
       "id": "ru-audience-logan",
@@ -44,7 +44,7 @@
       "count": 40,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/ru-logan.m3u"
+      "file": "./play/ru-logan.m3u"
     },
     {
       "id": "ru-audience-cis",
@@ -53,7 +53,7 @@
       "count": 40,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/cis-mix.m3u"
+      "file": "./play/cis-mix.m3u"
     },
     {
       "id": "ru-audience-popular",
@@ -62,7 +62,7 @@
       "count": 32,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/tv.m3u"
+      "file": "./play/tv.m3u"
     },
     {
       "id": "ru-audience-movies",
@@ -71,7 +71,7 @@
       "count": 30,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/movies.m3u"
+      "file": "./play/movies.m3u"
     },
     {
       "id": "ru-audience-cartoons",
@@ -80,7 +80,7 @@
       "count": 28,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/cartoons.m3u"
+      "file": "./play/cartoons.m3u"
     },
     {
       "id": "ru-audience-sport",
@@ -89,7 +89,7 @@
       "count": 30,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/sports.m3u"
+      "file": "./play/sports.m3u"
     },
     {
       "id": "ru-audience-news",
@@ -98,7 +98,7 @@
       "count": 30,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/news.m3u"
+      "file": "./play/news.m3u"
     },
     {
       "id": "ru-audience-music",
@@ -107,7 +107,7 @@
       "count": 30,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/music.m3u"
+      "file": "./play/music.m3u"
     },
     {
       "id": "franchise-movies-world",
@@ -116,7 +116,7 @@
       "count": 34,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/movies-world.m3u"
+      "file": "./play/movies-world.m3u"
     },
     {
       "id": "franchise-cartoons-world",
@@ -125,7 +125,7 @@
       "count": 34,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/cartoons-world.m3u"
+      "file": "./play/cartoons-world.m3u"
     },
     {
       "id": "franchise-family",
@@ -134,7 +134,7 @@
       "count": 34,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/family-world.m3u"
+      "file": "./play/family-world.m3u"
     },
     {
       "id": "franchise-series-world",
@@ -143,7 +143,7 @@
       "count": 19,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/series-world.m3u"
+      "file": "./play/series-world.m3u"
     },
     {
       "id": "franchise-anime",
@@ -152,7 +152,7 @@
       "count": 22,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/anime-world.m3u"
+      "file": "./play/anime-world.m3u"
     },
     {
       "id": "franchise-cartoons-ru",
@@ -161,7 +161,7 @@
       "count": 40,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/cartoons-ngrch.m3u"
+      "file": "./play/cartoons-ngrch.m3u"
     },
     {
       "id": "tv-main",
@@ -170,7 +170,7 @@
       "count": 32,
       "ci": "tv",
       "cn": "ТВ",
-      "file": "./assets/data/collections/tv.m3u"
+      "file": "./play/tv.m3u"
     },
     {
       "id": "tv-org",
@@ -179,7 +179,7 @@
       "count": 40,
       "ci": "tv",
       "cn": "ТВ",
-      "file": "./assets/data/collections/ru-iptvorg.m3u"
+      "file": "./play/ru-iptvorg.m3u"
     },
     {
       "id": "tv-world",
@@ -188,7 +188,7 @@
       "count": 34,
       "ci": "tv",
       "cn": "ТВ",
-      "file": "./assets/data/collections/world-mix.m3u"
+      "file": "./play/world-mix.m3u"
     },
     {
       "id": "ru-org",
@@ -197,7 +197,7 @@
       "count": 40,
       "ci": "russian",
       "cn": "Русскоязычное ТВ",
-      "file": "./assets/data/collections/ru-iptvorg.m3u"
+      "file": "./play/ru-iptvorg.m3u"
     },
     {
       "id": "ru-ngrch",
@@ -206,7 +206,7 @@
       "count": 40,
       "ci": "russian",
       "cn": "Русскоязычное ТВ",
-      "file": "./assets/data/collections/ru-ngrch.m3u"
+      "file": "./play/ru-ngrch.m3u"
     },
     {
       "id": "ru-logan",
@@ -215,7 +215,7 @@
       "count": 40,
       "ci": "russian",
       "cn": "Русскоязычное ТВ",
-      "file": "./assets/data/collections/ru-logan.m3u"
+      "file": "./play/ru-logan.m3u"
     },
     {
       "id": "by",
@@ -224,7 +224,7 @@
       "count": 17,
       "ci": "russian",
       "cn": "Русскоязычное ТВ",
-      "file": "./assets/data/collections/by-iptvorg.m3u"
+      "file": "./play/by-iptvorg.m3u"
     },
     {
       "id": "kz",
@@ -233,7 +233,7 @@
       "count": 25,
       "ci": "russian",
       "cn": "Русскоязычное ТВ",
-      "file": "./assets/data/collections/kz-iptvorg.m3u"
+      "file": "./play/kz-iptvorg.m3u"
     },
     {
       "id": "ua",
@@ -242,7 +242,7 @@
       "count": 25,
       "ci": "russian",
       "cn": "Русскоязычное ТВ",
-      "file": "./assets/data/collections/ua-iptvorg.m3u"
+      "file": "./play/ua-iptvorg.m3u"
     },
     {
       "id": "europe",
@@ -251,7 +251,7 @@
       "count": 34,
       "ci": "world",
       "cn": "ТВ мира",
-      "file": "./assets/data/collections/world-europe.m3u"
+      "file": "./play/world-europe.m3u"
     },
     {
       "id": "asia",
@@ -260,7 +260,7 @@
       "count": 34,
       "ci": "world",
       "cn": "ТВ мира",
-      "file": "./assets/data/collections/world-asia.m3u"
+      "file": "./play/world-asia.m3u"
     },
     {
       "id": "americas",
@@ -269,7 +269,7 @@
       "count": 34,
       "ci": "world",
       "cn": "ТВ мира",
-      "file": "./assets/data/collections/world-americas.m3u"
+      "file": "./play/world-americas.m3u"
     },
     {
       "id": "world-mix",
@@ -278,7 +278,7 @@
       "count": 34,
       "ci": "world",
       "cn": "ТВ мира",
-      "file": "./assets/data/collections/world-mix.m3u"
+      "file": "./play/world-mix.m3u"
     },
     {
       "id": "cartoon-main",
@@ -287,7 +287,7 @@
       "count": 28,
       "ci": "cartoons",
       "cn": "Мультфильмы",
-      "file": "./assets/data/collections/cartoons.m3u"
+      "file": "./play/cartoons.m3u"
     },
     {
       "id": "cartoon-ngrch",
@@ -296,7 +296,7 @@
       "count": 40,
       "ci": "cartoons",
       "cn": "Мультфильмы",
-      "file": "./assets/data/collections/cartoons-ngrch.m3u"
+      "file": "./play/cartoons-ngrch.m3u"
     },
     {
       "id": "cartoon-world",
@@ -305,7 +305,7 @@
       "count": 34,
       "ci": "cartoons",
       "cn": "Мультфильмы",
-      "file": "./assets/data/collections/cartoons-world.m3u"
+      "file": "./play/cartoons-world.m3u"
     },
     {
       "id": "kids-main",
@@ -314,7 +314,7 @@
       "count": 30,
       "ci": "kids",
       "cn": "Детям",
-      "file": "./assets/data/collections/kids.m3u"
+      "file": "./play/kids.m3u"
     },
     {
       "id": "kids-world",
@@ -323,7 +323,7 @@
       "count": 34,
       "ci": "kids",
       "cn": "Детям",
-      "file": "./assets/data/collections/kids-world.m3u"
+      "file": "./play/kids-world.m3u"
     },
     {
       "id": "kids-cartoon",
@@ -332,7 +332,7 @@
       "count": 40,
       "ci": "kids",
       "cn": "Детям",
-      "file": "./assets/data/collections/cartoons-ngrch.m3u"
+      "file": "./play/cartoons-ngrch.m3u"
     },
     {
       "id": "family",
@@ -341,7 +341,7 @@
       "count": 34,
       "ci": "family",
       "cn": "Семейное кино",
-      "file": "./assets/data/collections/family-world.m3u"
+      "file": "./play/family-world.m3u"
     },
     {
       "id": "family-cartoon",
@@ -350,7 +350,7 @@
       "count": 34,
       "ci": "family",
       "cn": "Семейное кино",
-      "file": "./assets/data/collections/cartoons-world.m3u"
+      "file": "./play/cartoons-world.m3u"
     },
     {
       "id": "family-movies",
@@ -359,7 +359,7 @@
       "count": 30,
       "ci": "family",
       "cn": "Семейное кино",
-      "file": "./assets/data/collections/movies.m3u"
+      "file": "./play/movies.m3u"
     },
     {
       "id": "movies-main",
@@ -368,7 +368,7 @@
       "count": 30,
       "ci": "movies",
       "cn": "Фильмы",
-      "file": "./assets/data/collections/movies.m3u"
+      "file": "./play/movies.m3u"
     },
     {
       "id": "movies-world",
@@ -377,7 +377,7 @@
       "count": 34,
       "ci": "movies",
       "cn": "Фильмы",
-      "file": "./assets/data/collections/movies-world.m3u"
+      "file": "./play/movies-world.m3u"
     },
     {
       "id": "movies-vod",
@@ -386,7 +386,7 @@
       "count": 34,
       "ci": "movies",
       "cn": "Фильмы",
-      "file": "./assets/data/collections/world-mix.m3u"
+      "file": "./play/world-mix.m3u"
     },
     {
       "id": "series-main",
@@ -395,7 +395,7 @@
       "count": 30,
       "ci": "series",
       "cn": "Сериалы",
-      "file": "./assets/data/collections/series.m3u"
+      "file": "./play/series.m3u"
     },
     {
       "id": "series-world",
@@ -404,7 +404,7 @@
       "count": 19,
       "ci": "series",
       "cn": "Сериалы",
-      "file": "./assets/data/collections/series-world.m3u"
+      "file": "./play/series-world.m3u"
     },
     {
       "id": "anime",
@@ -413,7 +413,7 @@
       "count": 22,
       "ci": "anime",
       "cn": "Аниме",
-      "file": "./assets/data/collections/anime-world.m3u"
+      "file": "./play/anime-world.m3u"
     },
     {
       "id": "jp",
@@ -422,7 +422,7 @@
       "count": 24,
       "ci": "anime",
       "cn": "Аниме",
-      "file": "./assets/data/collections/jp-iptvorg.m3u"
+      "file": "./play/jp-iptvorg.m3u"
     },
     {
       "id": "anime-asia",
@@ -431,7 +431,7 @@
       "count": 34,
       "ci": "anime",
       "cn": "Аниме",
-      "file": "./assets/data/collections/world-asia.m3u"
+      "file": "./play/world-asia.m3u"
     },
     {
       "id": "sports-main",
@@ -440,7 +440,7 @@
       "count": 30,
       "ci": "sports",
       "cn": "Спорт",
-      "file": "./assets/data/collections/sports.m3u"
+      "file": "./play/sports.m3u"
     },
     {
       "id": "sports-world",
@@ -449,7 +449,7 @@
       "count": 34,
       "ci": "sports",
       "cn": "Спорт",
-      "file": "./assets/data/collections/sports-world.m3u"
+      "file": "./play/sports-world.m3u"
     },
     {
       "id": "sports-org",
@@ -458,7 +458,7 @@
       "count": 34,
       "ci": "sports",
       "cn": "Спорт",
-      "file": "./assets/data/collections/sports-iptvorg.m3u"
+      "file": "./play/sports-iptvorg.m3u"
     },
     {
       "id": "news-main",
@@ -467,7 +467,7 @@
       "count": 30,
       "ci": "news",
       "cn": "Новости",
-      "file": "./assets/data/collections/news.m3u"
+      "file": "./play/news.m3u"
     },
     {
       "id": "news-world",
@@ -476,7 +476,7 @@
       "count": 34,
       "ci": "news",
       "cn": "Новости",
-      "file": "./assets/data/collections/news-world.m3u"
+      "file": "./play/news-world.m3u"
     },
     {
       "id": "news-org",
@@ -485,7 +485,7 @@
       "count": 34,
       "ci": "news",
       "cn": "Новости",
-      "file": "./assets/data/collections/world-mix.m3u"
+      "file": "./play/world-mix.m3u"
     },
     {
       "id": "music-main",
@@ -494,7 +494,7 @@
       "count": 30,
       "ci": "music",
       "cn": "Музыка",
-      "file": "./assets/data/collections/music.m3u"
+      "file": "./play/music.m3u"
     },
     {
       "id": "music-ngrch",
@@ -503,7 +503,7 @@
       "count": 40,
       "ci": "music",
       "cn": "Музыка",
-      "file": "./assets/data/collections/music-ngrch.m3u"
+      "file": "./play/music-ngrch.m3u"
     },
     {
       "id": "music-world",
@@ -512,7 +512,7 @@
       "count": 34,
       "ci": "music",
       "cn": "Музыка",
-      "file": "./assets/data/collections/music-world.m3u"
+      "file": "./play/music-world.m3u"
     },
     {
       "id": "doc-main",
@@ -521,7 +521,7 @@
       "count": 30,
       "ci": "documentary",
       "cn": "Документальные",
-      "file": "./assets/data/collections/documentary.m3u"
+      "file": "./play/documentary.m3u"
     },
     {
       "id": "doc-world",
@@ -530,7 +530,7 @@
       "count": 34,
       "ci": "documentary",
       "cn": "Документальные",
-      "file": "./assets/data/collections/doc-world.m3u"
+      "file": "./play/doc-world.m3u"
     },
     {
       "id": "ent-main",
@@ -539,7 +539,7 @@
       "count": 30,
       "ci": "entertainment",
       "cn": "Развлечения",
-      "file": "./assets/data/collections/entertainment.m3u"
+      "file": "./play/entertainment.m3u"
     },
     {
       "id": "ent-world",
@@ -548,7 +548,7 @@
       "count": 34,
       "ci": "entertainment",
       "cn": "Развлечения",
-      "file": "./assets/data/collections/ent-world.m3u"
+      "file": "./play/ent-world.m3u"
     },
     {
       "id": "classic-main",
@@ -557,7 +557,7 @@
       "count": 14,
       "ci": "classic",
       "cn": "Классика кино",
-      "file": "./assets/data/collections/classic.m3u"
+      "file": "./play/classic.m3u"
     },
     {
       "id": "classic-world",
@@ -566,7 +566,7 @@
       "count": 30,
       "ci": "classic",
       "cn": "Классика кино",
-      "file": "./assets/data/collections/classic-world.m3u"
+      "file": "./play/classic-world.m3u"
     },
     {
       "id": "comedy-main",
@@ -575,7 +575,7 @@
       "count": 14,
       "ci": "comedy",
       "cn": "Комедийное кино",
-      "file": "./assets/data/collections/comedy.m3u"
+      "file": "./play/comedy.m3u"
     },
     {
       "id": "comedy-world",
@@ -584,7 +584,7 @@
       "count": 16,
       "ci": "comedy",
       "cn": "Комедийное кино",
-      "file": "./assets/data/collections/comedy-world.m3u"
+      "file": "./play/comedy-world.m3u"
     },
     {
       "id": "ny-main",
@@ -593,7 +593,7 @@
       "count": 18,
       "ci": "new-year",
       "cn": "Новогоднее кино",
-      "file": "./assets/data/collections/new-year.m3u"
+      "file": "./play/new-year.m3u"
     },
     {
       "id": "ny-family",
@@ -602,7 +602,7 @@
       "count": 34,
       "ci": "new-year",
       "cn": "Новогоднее кино",
-      "file": "./assets/data/collections/family-world.m3u"
+      "file": "./play/family-world.m3u"
     },
     {
       "id": "ny-cartoon",
@@ -611,7 +611,7 @@
       "count": 28,
       "ci": "new-year",
       "cn": "Новогоднее кино",
-      "file": "./assets/data/collections/cartoons.m3u"
+      "file": "./play/cartoons.m3u"
     },
     {
       "id": "val-main",
@@ -620,7 +620,7 @@
       "count": 16,
       "ci": "valentine",
       "cn": "День святого Валентина",
-      "file": "./assets/data/collections/valentine.m3u"
+      "file": "./play/valentine.m3u"
     },
     {
       "id": "val-movies",
@@ -629,7 +629,7 @@
       "count": 34,
       "ci": "valentine",
       "cn": "День святого Валентина",
-      "file": "./assets/data/collections/movies-world.m3u"
+      "file": "./play/movies-world.m3u"
     },
     {
       "id": "val-music",
@@ -638,7 +638,7 @@
       "count": 30,
       "ci": "valentine",
       "cn": "День святого Валентина",
-      "file": "./assets/data/collections/music.m3u"
+      "file": "./play/music.m3u"
     },
     {
       "id": "def-main",
@@ -647,7 +647,7 @@
       "count": 16,
       "ci": "defender",
       "cn": "23 Февраля · мужское кино",
-      "file": "./assets/data/collections/defender.m3u"
+      "file": "./play/defender.m3u"
     },
     {
       "id": "def-movies",
@@ -656,7 +656,7 @@
       "count": 30,
       "ci": "defender",
       "cn": "23 Февраля · мужское кино",
-      "file": "./assets/data/collections/movies.m3u"
+      "file": "./play/movies.m3u"
     },
     {
       "id": "def-sport",
@@ -665,7 +665,7 @@
       "count": 30,
       "ci": "defender",
       "cn": "23 Февраля · мужское кино",
-      "file": "./assets/data/collections/sports.m3u"
+      "file": "./play/sports.m3u"
     },
     {
       "id": "women-main",
@@ -674,7 +674,7 @@
       "count": 16,
       "ci": "women",
       "cn": "8 Марта · кино для всех",
-      "file": "./assets/data/collections/women.m3u"
+      "file": "./play/women.m3u"
     },
     {
       "id": "women-family",
@@ -683,7 +683,7 @@
       "count": 34,
       "ci": "women",
       "cn": "8 Марта · кино для всех",
-      "file": "./assets/data/collections/family-world.m3u"
+      "file": "./play/family-world.m3u"
     },
     {
       "id": "women-comedy",
@@ -692,7 +692,7 @@
       "count": 14,
       "ci": "women",
       "cn": "8 Марта · кино для всех",
-      "file": "./assets/data/collections/comedy.m3u"
+      "file": "./play/comedy.m3u"
     },
     {
       "id": "victory-main",
@@ -701,7 +701,7 @@
       "count": 13,
       "ci": "victory",
       "cn": "9 Мая · кино о войне",
-      "file": "./assets/data/collections/victory.m3u"
+      "file": "./play/victory.m3u"
     },
     {
       "id": "victory-doc",
@@ -710,7 +710,7 @@
       "count": 30,
       "ci": "victory",
       "cn": "9 Мая · кино о войне",
-      "file": "./assets/data/collections/documentary.m3u"
+      "file": "./play/documentary.m3u"
     },
     {
       "id": "victory-classic",
@@ -719,7 +719,7 @@
       "count": 14,
       "ci": "victory",
       "cn": "9 Мая · кино о войне",
-      "file": "./assets/data/collections/classic.m3u"
+      "file": "./play/classic.m3u"
     },
     {
       "id": "hw-main",
@@ -728,7 +728,7 @@
       "count": 12,
       "ci": "halloween",
       "cn": "Хэллоуин · ужасы",
-      "file": "./assets/data/collections/halloween.m3u"
+      "file": "./play/halloween.m3u"
     },
     {
       "id": "hw-series",
@@ -737,7 +737,7 @@
       "count": 19,
       "ci": "halloween",
       "cn": "Хэллоуин · ужасы",
-      "file": "./assets/data/collections/series-world.m3u"
+      "file": "./play/series-world.m3u"
     },
     {
       "id": "hw-movies",
@@ -746,7 +746,7 @@
       "count": 34,
       "ci": "halloween",
       "cn": "Хэллоуин · ужасы",
-      "file": "./assets/data/collections/movies-world.m3u"
+      "file": "./play/movies-world.m3u"
     },
     {
       "id": "ru-audience-extra",
@@ -755,7 +755,7 @@
       "count": 81,
       "ci": "ru-audience",
       "cn": "Русскоязычное ТВ · всё сразу",
-      "file": "./assets/data/collections/ru-extra.m3u",
+      "file": "./play/ru-extra.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -765,7 +765,7 @@
       "count": 4,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/shrek-full-unofficial.m3u",
+      "file": "./play/shrek-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -775,7 +775,7 @@
       "count": 8,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/harry-potter-full-unofficial.m3u",
+      "file": "./play/harry-potter-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -785,7 +785,7 @@
       "count": 4,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/franchise-unofficial-torrents.m3u",
+      "file": "./play/franchise-unofficial-torrents.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -795,7 +795,7 @@
       "count": 5,
       "ci": "franchise-films",
       "cn": "Киносерии и Франшизфильмы",
-      "file": "./assets/data/collections/home-alone-full-unofficial.m3u",
+      "file": "./play/home-alone-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -805,7 +805,7 @@
       "count": 2,
       "ci": "franchise-films",
       "cn": "Киносерии и Франшизфильмы",
-      "file": "./assets/data/collections/grinch-full-unofficial.m3u",
+      "file": "./play/grinch-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -815,7 +815,7 @@
       "count": 2,
       "ci": "franchise-films",
       "cn": "Киносерии и Франшизфильмы",
-      "file": "./assets/data/collections/frozen-full-unofficial.m3u",
+      "file": "./play/frozen-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -825,7 +825,7 @@
       "count": 1,
       "ci": "franchise-films",
       "cn": "Киносерии и Франшизфильмы",
-      "file": "./assets/data/collections/klaus-full-unofficial.m3u",
+      "file": "./play/klaus-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -835,7 +835,7 @@
       "count": 5,
       "ci": "franchise-films",
       "cn": "Киносерии и Франшизфильмы",
-      "file": "./assets/data/collections/ice-age-full-unofficial.m3u",
+      "file": "./play/ice-age-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -845,7 +845,7 @@
       "count": 2,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/madagascar-full-unofficial.m3u",
+      "file": "./play/madagascar-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -855,7 +855,7 @@
       "count": 3,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/kung-fu-panda-full-unofficial.m3u",
+      "file": "./play/kung-fu-panda-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -865,7 +865,7 @@
       "count": 3,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/cars-full-unofficial.m3u",
+      "file": "./play/cars-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -875,7 +875,7 @@
       "count": 2,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/httyd-full-unofficial.m3u",
+      "file": "./play/httyd-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -885,7 +885,7 @@
       "count": 3,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/toy-story-full-unofficial.m3u",
+      "file": "./play/toy-story-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -895,7 +895,7 @@
       "count": 2,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/monsters-inc-full-unofficial.m3u",
+      "file": "./play/monsters-inc-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -905,7 +905,7 @@
       "count": 2,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/incredibles-full-unofficial.m3u",
+      "file": "./play/incredibles-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -915,7 +915,7 @@
       "count": 2,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/nemo-full-unofficial.m3u",
+      "file": "./play/nemo-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -925,7 +925,7 @@
       "count": 3,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/spider-man-raimi-full-unofficial.m3u",
+      "file": "./play/spider-man-raimi-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -935,7 +935,7 @@
       "count": 3,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/pirates-full-unofficial.m3u",
+      "file": "./play/pirates-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -945,7 +945,7 @@
       "count": 3,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/pixar-2000s-full-unofficial.m3u",
+      "file": "./play/pixar-2000s-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -955,7 +955,7 @@
       "count": 5,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/dreamworks-disney-2000s-full-unofficial.m3u",
+      "file": "./play/dreamworks-disney-2000s-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -965,7 +965,7 @@
       "count": 8,
       "ci": "franchise-films",
       "cn": "Киносерии и мультфраншизы",
-      "file": "./assets/data/collections/nostalgia-2000s-liveaction-full-unofficial.m3u",
+      "file": "./play/nostalgia-2000s-liveaction-full-unofficial.m3u",
       "label": "НЕОФИЦИАЛЬНО"
     },
     {
@@ -975,7 +975,7 @@
       "count": 18,
       "ci": "open-cinema",
       "cn": "Открытое кино · в плеере",
-      "file": "./assets/data/collections/open-animation.m3u",
+      "file": "./play/open-animation.m3u",
       "label": "ОТКРЫТОЕ КИНО"
     },
     {
@@ -985,7 +985,7 @@
       "count": 14,
       "ci": "open-cinema",
       "cn": "Открытое кино · в плеере",
-      "file": "./assets/data/collections/open-fantasy.m3u",
+      "file": "./play/open-fantasy.m3u",
       "label": "ОТКРЫТОЕ КИНО"
     },
     {
@@ -995,7 +995,7 @@
       "count": 12,
       "ci": "open-cinema",
       "cn": "Открытое кино · в плеере",
-      "file": "./assets/data/collections/open-family.m3u",
+      "file": "./play/open-family.m3u",
       "label": "ОТКРЫТОЕ КИНО"
     },
     {
@@ -1005,7 +1005,7 @@
       "count": 16,
       "ci": "open-cinema",
       "cn": "Открытое кино · в плеере",
-      "file": "./assets/data/collections/open-classics.m3u",
+      "file": "./play/open-classics.m3u",
       "label": "ОТКРЫТОЕ КИНО"
     },
     {
@@ -1015,7 +1015,7 @@
       "count": 12,
       "ci": "open-cinema",
       "cn": "Открытое кино · в плеере",
-      "file": "./assets/data/collections/open-shorts.m3u",
+      "file": "./play/open-shorts.m3u",
       "label": "ОТКРЫТОЕ КИНО"
     }
   ],

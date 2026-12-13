@@ -1,0 +1,110 @@
+﻿<!doctype html>
+<html lang="ru" data-tv-mode="auto">
+<head>
+  <meta charset="utf-8">
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0a0a">
+  <script src="./assets/js/theme-init.js"></script>
+  <title>Конструктор плейлистов — dev4rev TV</title>
+  <meta name="description" content="Локальный конструктор M3U-плейлистов: подборки, плейлисты и источники с кастомными именами.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/main.css">
+  <link rel="stylesheet" href="./assets/css/pages.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <div class="page-header__inner">
+        <a class="page-brand" href="./">dev4rev<span class="dot">.</span>tv</a>
+        <a class="page-back" href="./">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          На главную
+        </a>
+      </div>
+    </header>
+
+    <main class="doc-page maker-page">
+      <p class="doc-eyebrow">Инструмент · конструктор</p>
+      <h1>Конструктор плейлистов</h1>
+      <p class="doc-lead">Соберите M3U-плейлист из подборок, плейлистов и источников. У каждого элемента можно задать своё имя. Итоговый файл работает на сайте и в M3U-плеерах.</p>
+
+      <section class="doc-section join-form-wrap">
+        <div class="maker">
+          <div class="maker__toolbar">
+            <button type="button" class="shelf__all maker__btn" id="mkAddCollection">+ Подборка</button>
+            <button type="button" class="shelf__all maker__btn" id="mkAddPlaylist">+ Плейлист</button>
+            <button type="button" class="shelf__all maker__btn" id="mkAddSource">+ Источник</button>
+            <button type="button" class="shelf__all maker__btn" id="mkImport">Импорт M3U</button>
+            <input type="file" id="mkFile" accept=".m3u,.m3u8,.txt,.json" hidden>
+            <button type="button" class="shelf__all maker__btn" id="mkClear">Очистить</button>
+          </div>
+
+          <div class="maker__layout">
+            <div class="maker__tree-panel">
+              <div class="maker__panel-head">
+                <h2 class="maker__panel-title">Структура</h2>
+                <span class="maker__panel-hint">подборка → плейлист → источник</span>
+              </div>
+              <div class="maker__tree" id="mkTree" role="tree" aria-label="Структура плейлиста"></div>
+            </div>
+
+            <div class="maker__editor-panel">
+              <div class="maker__panel-head">
+                <h2 class="maker__panel-title">Свойства</h2>
+                <span class="maker__panel-hint" id="mkSelKind">ничего не выбрано</span>
+              </div>
+              <div class="maker__editor" id="mkEditor">
+                <p class="maker__empty">Выберите элемент слева или добавьте новый.</p>
+              </div>
+            </div>
+          </div>
+
+          <p class="join-form__status" id="plStatus" role="status" aria-live="polite"></p>
+
+          <div class="maker__result">
+            <div class="maker__result-head">
+              <h2 class="maker__result-title">Результат (M3U)</h2>
+              <div class="maker__actions">
+                <button type="button" class="join-form__submit maker__btn-primary" id="plBuild">Собрать M3U</button>
+                <button type="button" class="shelf__all maker__btn" id="plCopy">Копировать</button>
+                <button type="button" class="shelf__all maker__btn" id="plDownload">Скачать .m3u</button>
+                <button type="button" class="shelf__all maker__btn" id="plOpen">Открыть на сайте</button>
+              </div>
+            </div>
+            <textarea class="join-form__input join-form__textarea maker__output" id="plOutput" rows="12" readonly placeholder="#EXTM3U..."></textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="doc-section">
+        <h2>Как это работает</h2>
+        <ul>
+          <li><strong>Подборка</strong> — верхний уровень (например, «Моё ТВ»). <strong>Плейлист</strong> — группа внутри подборки. <strong>Источник</strong> — ссылка на видео/стрим/плейлист.</li>
+          <li>У каждого элемента есть своё имя. Для источника можно указать URL и (необязательно) логотип.</li>
+          <li>Ссылки на <code>.m3u/.m3u8</code> при импорте разворачиваются в элементы; можно также добавить их как обычный источник.</li>
+          <li>YouTube/VK/Rutube/Telegram-ссылки сохраняются в M3U; наш сайт открывает их во встроенном режиме. Внешние M3U-плееры могут не поддерживать такие ссылки напрямую.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <div class="page-footer__inner">
+        <span>© <span id="since">2023</span>–<span id="y"></span> dev4rev</span>
+        <a href="./make-playlist">Собрать плейлист</a>
+        <a href="./privacy">Политика конфиденциальности</a>
+        <a href="https://dev4rev.ru/">dev4rev.ru</a>
+      </div>
+    </footer>
+  </div>
+  <script src="./assets/js/theme.js" defer></script>
+  <script src="./assets/js/consent.js" defer></script>
+  <script src="./assets/js/playlist.js" defer></script>
+  <script src="./assets/js/playlist-maker.js" defer></script>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

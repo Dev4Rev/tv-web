@@ -837,20 +837,50 @@
         var files = torrentFileInput.files || [];
         if (files.length > 1) {
           clearAttachedTorrent(false);
-          setStatus('Можно приложить только один торрент-файл', 'error');
+          setStatus('Можно выбрать только один файл.', 'error');
           return;
         }
         var file = files[0];
         if (!file) { clearAttachedTorrent(false); return; }
-        if (!/\.torrent$/i.test(file.name) && file.type !== 'application/x-bittorrent') {
-          clearAttachedTorrent(false);
-          setStatus('Нужен файл с расширением .torrent', 'error');
+
+        var name = String(file.name || '');
+        var isTorrent = /\.torrent$/i.test(name) || file.type === 'application/x-bittorrent';
+        var isPlaylist = /\.(m3u8?|json|txt)$/i.test(name);
+
+        if (isTorrent) {
+          attachedTorrentFile = file;
+          attachBtn.classList.add('is-active');
+          if (input) input.value = name;
+          setStatus('Торрент выбран: ' + name, 'ok');
           return;
         }
-        attachedTorrentFile = file;
-        attachBtn.classList.add('is-active');
-        if (input) input.value = file.name;
-        setStatus('Торрент приложен: ' + file.name, 'ok');
+
+        if (isPlaylist) {
+          clearAttachedTorrent(false);
+          var reader = new FileReader();
+          reader.onload = function () {
+            var text = String(reader.result || '');
+            var channels = [];
+            try {
+              var trimmed = text.trim();
+              if (trimmed.charAt(0) === '{' || trimmed.charAt(0) === '[' || /\.json$/i.test(name)) {
+                channels = window.dev4revParsePlaylistJson ? window.dev4revParsePlaylistJson(text) : [];
+              } else {
+                channels = window.dev4revParseM3U ? window.dev4revParseM3U(text) : [];
+              }
+            } catch (e) { channels = []; }
+            if (!channels.length) { setStatus('Не удалось распознать плейлист в файле.', 'error'); return; }
+            setStatus('Плейлист загружен: ' + name, 'ok');
+            showPlayer();
+            loadChannels(channels, { label: name, name: name.replace(/\.[^.]+$/, ''), focusName: channels[0] && channels[0].name });
+          };
+          reader.onerror = function () { setStatus('Не удалось прочитать файл.', 'error'); };
+          reader.readAsText(file);
+          return;
+        }
+
+        clearAttachedTorrent(false);
+        setStatus('Поддерживаются файлы .m3u, .m3u8, .json, .txt или .torrent', 'error');
       });
     }
 
@@ -951,8 +981,32 @@
     try {
       var shared = new URLSearchParams(window.location.search).get('playlist');
       if (shared) {
-        if (/^https?:\/\//i.test(shared)) load(shared);
-        else if (/^\.?\//.test(shared)) load(new URL(shared, window.location.href).href);
+        if (shared === 'maker' || shared === 'session:maker') {
+          var makerM3U = '';
+          try { makerM3U = sessionStorage.getItem('dev4rev.maker.m3u') || ''; } catch (e2) {}
+          if (makerM3U && window.dev4revParseM3U) {
+            window.__dev4revAutoBooted = true;
+            try { pendingAutoBoot = false; } catch (e0) {}
+            var makerChannels = window.dev4revParseM3U(makerM3U);
+            if (makerChannels && makerChannels.length) {
+              var runMakerHandoff = function () {
+                try {
+                  showPlayer();
+                  loadChannels(makerChannels, { label: '\u041c\u043e\u0439 \u043f\u043b\u0435\u0439\u043b\u0438\u0441\u0442', name: '\u041c\u043e\u0439 \u043f\u043b\u0435\u0439\u043b\u0438\u0441\u0442', focusName: makerChannels[0] && makerChannels[0].name });
+                  try { window.history.replaceState(null, '', window.location.pathname); } catch (e3) {}
+                } catch (e4) { console.error('[dev4rev/maker-handoff]', e4); }
+              };
+              setTimeout(runMakerHandoff, 0);
+              window.addEventListener('load', function () { setTimeout(runMakerHandoff, 50); }, { once: true });
+            }
+          }
+        } else if (/^https?:\/\//i.test(shared)) {
+          load(shared);
+        } else if (/^\.?\//.test(shared)) {
+          load(new URL(shared, window.location.href).href);
+        }
+      } else {
+        load(new URL('./play/new-year.m3u', window.location.href).href);
       }
     } catch (e) {}
 
